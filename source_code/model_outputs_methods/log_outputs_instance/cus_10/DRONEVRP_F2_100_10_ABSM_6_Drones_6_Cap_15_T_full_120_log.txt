@@ -1,0 +1,420 @@
+CASE CONFIGURATION: Customers = 10, ABSMs = 6, Drones = 6, Capacity = 15 pounds, Flight time with full energy = 120 minutes, Planning Horizon = 300
+Greedy route 1: [0, 6, 7, 10, 9, 2, 1001, 1, 8, 0]
+Total time: 165.22
+Greedy route 2: [0, 5, 3, 4, 0]
+Total time: 80.14
+Total greedy solution time: 245.36
+
+====================================================================================================
+Solution Method: MILP
+====================================================================================================
+Set parameter TimeLimit to value 600
+Set parameter MIPFocus to value 3
+DC: {0}
+Customers: {1, 2, 3, 4, 5, 6, 7, 8, 9, 10}
+ABSM: {1001, 1002, 1003, 1004, 1005, 1006}
+Drones: {1, 2, 3, 4, 5, 6}
+Gurobi Optimizer version 12.0.1 build v12.0.1rc0 (mac64[arm] - Darwin 24.6.0 24G419)
+
+CPU model: Apple M3
+Thread count: 8 physical cores, 8 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  600
+MIPFocus  3
+
+Optimize a model with 124829 rows, 5406 columns and 27000966 nonzeros
+Model fingerprint: 0x0fc2a0e5
+Variable types: 3570 continuous, 1836 integer (1836 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+02]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 4e+02]
+Presolve removed 582 rows and 408 columns (presolve time = 6s)...
+Presolve removed 678 rows and 504 columns (presolve time = 10s)...
+Presolve removed 774 rows and 504 columns (presolve time = 15s)...
+Presolve removed 774 rows and 504 columns (presolve time = 21s)...
+Presolve removed 774 rows and 504 columns (presolve time = 25s)...
+Presolve removed 774 rows and 504 columns (presolve time = 30s)...
+Presolve removed 774 rows and 504 columns (presolve time = 35s)...
+Presolve removed 774 rows and 504 columns
+Presolve time: 38.74s
+Presolved: 124055 rows, 4902 columns, 27004342 nonzeros
+Variable types: 1638 continuous, 3264 integer (1836 binary)
+Found heuristic solution: objective 528.3400000
+Root relaxation presolved: 124055 rows, 4902 columns, 27004342 nonzeros
+
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0      handle free variables                         49s
+     343   -0.0000000e+00   0.000000e+00   0.000000e+00     49s
+     343   -0.0000000e+00   0.000000e+00   0.000000e+00     50s
+     343    0.0000000e+00   0.000000e+00   0.000000e+00     50s
+
+Use crossover to convert LP symmetric solution to basic solution...
+
+Root crossover log...
+
+     112 DPushes remaining with DInf 0.0000000e+00                50s
+
+     506 PPushes remaining with PInf 0.0000000e+00                50s
+       0 PPushes remaining with PInf 0.0000000e+00                51s
+
+  Push phase complete: Pinf 0.0000000e+00, Dinf 0.0000000e+00     51s
+
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+     852    0.0000000e+00   0.000000e+00   0.000000e+00     51s
+     852    0.0000000e+00   0.000000e+00   0.000000e+00     52s
+
+Root relaxation: objective 0.000000e+00, 852 iterations, 8.07 seconds (21.68 work units)
+Total elapsed time = 72.06s (DegenMoves)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0    0.00000    0  442  528.34000    0.00000   100%     -  121s
+H    0     0                     517.5500000    0.00000   100%     -  125s
+     0     0    0.00000    0  109  517.55000    0.00000   100%     -  221s
+H    0     0                     484.3000000    0.00000   100%     -  226s
+     0     0    0.00000    0   82  484.30000    0.00000   100%     -  297s
+     0     0    0.00000    0   68  484.30000    0.00000   100%     -  370s
+H    0     0                     479.1100000    0.00000   100%     -  375s
+     0     0    0.00000    0   68  479.11000    0.00000   100%     -  376s
+     0     0    0.00000    0   78  479.11000    0.00000   100%     -  433s
+     0     0    0.00000    0   78  479.11000    0.00000   100%     -  437s
+     0     0    0.00000    0   95  479.11000    0.00000   100%     -  507s
+H    0     0                     468.3200000    0.00000   100%     -  512s
+     0     0    0.00000    0   95  468.32000    0.00000   100%     -  512s
+     0     0    0.00000    0   82  468.32000    0.00000   100%     -  598s
+
+Cutting planes:
+  Gomory: 118
+  Implied bound: 27
+  MIR: 7
+  StrongCG: 19
+  Flow cover: 760
+  Zero half: 8
+  Mod-K: 14
+  RLT: 554
+  PSD: 26
+
+Explored 1 nodes (39620 simplex iterations) in 600.51 seconds (1643.51 work units)
+Thread count was 8 (of 8 available processors)
+
+Solution count 5: 468.32 479.11 484.3 ... 528.34
+
+Time limit reached
+Best objective 4.683200000000e+02, best bound 0.000000000000e+00, gap 100.0000%
+Time limit reached, best solution found so far.
+Total time: 468.32000000000005
+MIP Gap: 1.0000 (100.00%)
+Solution may be suboptimal due to time limit.
+y_ijk[0,3,1]: 1.0
+y_ijk[0,4,3]: 1.0
+y_ijk[0,5,6]: 1.0
+y_ijk[0,6,2]: 1.0
+y_ijk[0,8,4]: 1.0
+y_ijk[0,9,5]: 1.0
+y_ijk[1,0,1]: 1.0
+y_ijk[2,7,3]: 1.0
+y_ijk[3,1,1]: 1.0
+y_ijk[4,2,3]: 1.0
+y_ijk[5,1006,6]: 1.0
+y_ijk[6,0,2]: 1.0
+y_ijk[7,0,3]: 1.0
+y_ijk[8,0,4]: 1.0
+y_ijk[9,0,5]: 1.0
+y_ijk[10,0,6]: 1.0
+y_ijk[1006,10,6]: 1.0
+b_ik[0,1]: 5.269999999998049
+b_ik[0,2]: 107.55999999999915
+b_ik[0,3]: 16.95999999999691
+b_ik[0,4]: 55.8199999999991
+b_ik[0,5]: 48.179999999999154
+b_ik[0,6]: 82.26999999999882
+b_ik[1,1]: 37.03
+b_ik[1,2]: 22.639999999998793
+b_ik[1,3]: 22.509999999999366
+b_ik[1,5]: 22.909999999999286
+b_ik[1,6]: 22.07999999999865
+b_ik[2,1]: 8.11999999999935
+b_ik[2,2]: 14.659999999999116
+b_ik[2,3]: 43.219999999999104
+b_ik[2,4]: 16.279999999999177
+b_ik[2,6]: 13.4
+b_ik[3,1]: 89.0
+b_ik[3,2]: 30.9
+b_ik[3,4]: 23.70999999999924
+b_ik[3,5]: 24.159999999999116
+b_ik[3,6]: 36.939999999998776
+b_ik[4,2]: 35.65999999999934
+b_ik[4,3]: 84.32999999999998
+b_ik[4,4]: 29.759999999999366
+b_ik[4,5]: 26.159999999999343
+b_ik[4,6]: 40.9
+b_ik[5,2]: 26.339999999999293
+b_ik[5,4]: 14.6
+b_ik[5,5]: 24.729999999999166
+b_ik[5,6]: 92.9
+b_ik[6,1]: 6.119999999999379
+b_ik[6,2]: 113.78
+b_ik[6,3]: 6.2099999999988995
+b_ik[6,6]: 5.459999999999326
+b_ik[7,1]: 10.479999999999336
+b_ik[7,2]: 3.0
+b_ik[7,3]: 29.179999999998245
+b_ik[7,4]: 2.619999999999237
+b_ik[7,6]: 11.9
+b_ik[8,1]: 24.8
+b_ik[8,2]: 21.77999999999929
+b_ik[8,3]: 26.17999999999921
+b_ik[8,4]: 87.90999999999998
+b_ik[8,5]: 19.159999999999286
+b_ik[8,6]: 19.58999999999935
+b_ik[9,1]: 29.069999999999396
+b_ik[9,2]: 27.379999999999256
+b_ik[9,3]: 26.4
+b_ik[9,4]: 22.97999999999928
+b_ik[9,5]: 84.09
+b_ik[9,6]: 33.53999999999928
+b_ik[10,1]: 21.5
+b_ik[10,2]: 10.809999999999263
+b_ik[10,3]: 20.789999999999083
+b_ik[10,4]: 1.5299999999992622
+b_ik[10,6]: 104.43999999999964
+b_ik[1006,6]: 57.619999999998896
+u_ijk[0,3,1]: 12.0
+u_ijk[0,4,3]: 12.0
+u_ijk[0,5,6]: 10.0
+u_ijk[1,0,1]: 15.0
+u_ijk[1,0,2]: 15.0
+u_ijk[1,0,3]: 15.0
+u_ijk[1,0,4]: 15.0
+u_ijk[1,0,5]: 15.0
+u_ijk[1,0,6]: 15.0
+u_ijk[2,0,1]: 15.0
+u_ijk[2,0,2]: 15.0
+u_ijk[2,0,3]: 15.0
+u_ijk[2,0,4]: 15.0
+u_ijk[2,0,5]: 15.0
+u_ijk[2,0,6]: 15.0
+u_ijk[2,7,3]: 6.0
+u_ijk[3,0,1]: 15.0
+u_ijk[3,0,2]: 15.0
+u_ijk[3,0,3]: 15.0
+u_ijk[3,0,4]: 15.0
+u_ijk[3,0,5]: 15.0
+u_ijk[3,0,6]: 15.0
+u_ijk[3,1,1]: 11.0
+u_ijk[4,0,1]: 15.0
+u_ijk[4,0,2]: 15.0
+u_ijk[4,0,3]: 15.0
+u_ijk[4,0,4]: 15.0
+u_ijk[4,0,5]: 15.0
+u_ijk[4,0,6]: 15.0
+u_ijk[4,2,3]: 8.0
+u_ijk[5,0,1]: 15.0
+u_ijk[5,0,2]: 15.0
+u_ijk[5,0,3]: 15.0
+u_ijk[5,0,4]: 15.0
+u_ijk[5,0,5]: 15.0
+u_ijk[5,0,6]: 15.0
+u_ijk[5,1006,6]: 10.0
+u_ijk[6,0,1]: 15.0
+u_ijk[6,0,2]: 15.0
+u_ijk[6,0,3]: 15.0
+u_ijk[6,0,4]: 15.0
+u_ijk[6,0,5]: 15.0
+u_ijk[6,0,6]: 15.0
+u_ijk[7,0,1]: 15.0
+u_ijk[7,0,2]: 15.0
+u_ijk[7,0,3]: 15.0
+u_ijk[7,0,4]: 15.0
+u_ijk[7,0,5]: 15.0
+u_ijk[7,0,6]: 15.0
+u_ijk[8,0,1]: 15.0
+u_ijk[8,0,2]: 15.0
+u_ijk[8,0,3]: 15.0
+u_ijk[8,0,4]: 15.0
+u_ijk[8,0,5]: 15.0
+u_ijk[8,0,6]: 15.0
+u_ijk[9,0,1]: 15.0
+u_ijk[9,0,2]: 15.0
+u_ijk[9,0,3]: 15.0
+u_ijk[9,0,4]: 15.0
+u_ijk[9,0,5]: 15.0
+u_ijk[9,0,6]: 15.0
+u_ijk[10,0,1]: 15.0
+u_ijk[10,0,2]: 15.0
+u_ijk[10,0,3]: 15.0
+u_ijk[10,0,4]: 15.0
+u_ijk[10,0,5]: 15.0
+u_ijk[10,0,6]: 15.0
+u_ijk[1001,0,1]: 15.0
+u_ijk[1001,0,2]: 15.0
+u_ijk[1001,0,3]: 15.0
+u_ijk[1001,0,4]: 15.0
+u_ijk[1001,0,5]: 15.0
+u_ijk[1001,0,6]: 15.0
+u_ijk[1002,0,1]: 15.0
+u_ijk[1002,0,2]: 15.0
+u_ijk[1002,0,3]: 15.0
+u_ijk[1002,0,4]: 15.0
+u_ijk[1002,0,5]: 15.0
+u_ijk[1002,0,6]: 15.0
+u_ijk[1003,0,1]: 15.0
+u_ijk[1003,0,2]: 15.0
+u_ijk[1003,0,3]: 15.0
+u_ijk[1003,0,4]: 15.0
+u_ijk[1003,0,5]: 15.0
+u_ijk[1003,0,6]: 15.0
+u_ijk[1004,0,1]: 15.0
+u_ijk[1004,0,2]: 15.0
+u_ijk[1004,0,3]: 15.0
+u_ijk[1004,0,4]: 15.0
+u_ijk[1004,0,5]: 15.0
+u_ijk[1004,0,6]: 15.0
+u_ijk[1005,0,1]: 15.0
+u_ijk[1005,0,2]: 15.0
+u_ijk[1005,0,3]: 15.0
+u_ijk[1005,0,4]: 15.0
+u_ijk[1005,0,5]: 15.0
+u_ijk[1005,0,6]: 15.0
+u_ijk[1006,0,1]: 15.0
+u_ijk[1006,0,2]: 15.0
+u_ijk[1006,0,3]: 15.0
+u_ijk[1006,0,4]: 15.0
+u_ijk[1006,0,5]: 15.0
+u_ijk[1006,0,6]: 15.0
+u_ijk[1006,10,6]: 9.0
+T_ijk[0,3,1]: 31.0
+T_ijk[0,4,3]: 35.67
+T_ijk[0,5,6]: 27.1
+T_ijk[0,6,2]: 6.219999999999999
+T_ijk[0,8,4]: 32.09
+T_ijk[0,9,5]: 35.91
+T_ijk[1,0,1]: 31.760000000000005
+T_ijk[2,7,3]: 14.039999999999987
+T_ijk[3,1,1]: 51.97
+T_ijk[4,2,3]: 41.11
+T_ijk[5,1006,6]: 35.28
+T_ijk[6,0,2]: 6.219999999999999
+T_ijk[7,0,3]: 12.219999999999999
+T_ijk[8,0,4]: 32.09
+T_ijk[9,0,5]: 35.91
+T_ijk[10,0,6]: 22.17
+T_ijk[1006,10,6]: 17.56
+
+Drone 1 Complete Route: 0 → 3 → 1 → 0
+
+Drone 2 Complete Route: 0 → 6 → 0
+
+Drone 3 Complete Route: 0 → 4 → 2 → 7 → 0
+
+Drone 4 Complete Route: 0 → 8 → 0
+
+Drone 5 Complete Route: 0 → 9 → 0
+
+Drone 6 Complete Route: 0 → 5 → 1006 → 10 → 0
+[REPORT][MILP] columns(N/A; vars=5406) | nodes=1 | UB=468.32000000000005 | LB=0.0 | gap=1.0
+MILP runtime: 610.87s, objective: 468.32000000000005, gap: 1.0, depot_revisit_time: 0.00, absm_visit_time: 50.84
+
+====================================================================================================
+Solution Method: Branch and Price (Labeling)
+====================================================================================================
+
+=================================================================
+  BRANCH AND PRICE (LABELING)  |  DRONEVRP_F2_100_10_ABSM_6_Drones_6_Cap_15_T_full_120
+  time_limit: 600s
+=================================================================
+
+[Node 1] depth=0  forbidden=0  required=0  forced_cd=0  blocked_cd=0  pool=2  ub=inf  t=0.0s
+    [CG iter 0] Added column 3 drone=1  RC=-146.8400  time=98.52  route=[0, 10, 5, 0]
+    [CG iter 1] Added column 4 drone=1  RC=-125.9200  time=101.06  route=[0, 1, 5, 0]
+    [CG iter 2] Added column 5 drone=1  RC=-80.9200  time=164.44  route=[0, 10, 1, 1001, 4, 5, 0]
+    [CG iter 3] Added column 6 drone=1  RC=-56.5300  time=166.33  route=[0, 9, 10, 1, 1001, 5, 0]
+    [CG iter 4] Added column 7 drone=1  RC=-126.7500  time=197.83  route=[0, 8, 5, 4, 1002, 9, 0]
+    [CG iter 5] Added column 8 drone=1  RC=-55.4300  time=143.04  route=[0, 5, 1005, 8, 1, 10, 0]
+    [CG iter 6] Added column 9 drone=1  RC=-92.3700  time=154.57  route=[0, 5, 4, 1002, 2, 9, 10, 0]
+    [CG iter 7] Added column 10 drone=1  RC=-126.9000  time=91.71  route=[0, 6, 5, 4, 0]
+    [CG iter 8] Added column 11 drone=1  RC=-148.9900  time=104.15  route=[0, 7, 5, 4, 0]
+    [CG iter 9] Added column 12 drone=1  RC=-123.8133  time=83.49  route=[0, 10, 9, 7, 6, 0]
+    [CG iter 10] Added column 13 drone=1  RC=-40.3917  time=143.63  route=[0, 5, 4, 2, 7, 1006, 10, 0]
+    [CG iter 11] Added column 14 drone=1  RC=-73.5600  time=216.10  route=[0, 1, 8, 1004, 9, 7, 1006, 4, 5, 0]
+    [CG iter 12] Added column 15 drone=1  RC=-67.6400  time=135.76  route=[0, 6, 10, 2, 5, 3, 1005, 0]
+    [CG iter 13] Added column 16 drone=1  RC=-84.0700  time=149.17  route=[0, 5, 8, 6, 7, 1006, 2, 0]
+    [CG iter 14] Added column 17 drone=1  RC=-26.5050  time=95.63  route=[0, 1, 8, 10, 6, 0]
+    [CG iter 15] Added column 18 drone=1  RC=-18.8000  time=117.26  route=[0, 1, 8, 10, 7, 2, 0]
+    [CG iter 16] Added column 19 drone=1  RC=-34.3600  time=97.08  route=[0, 5, 2, 7, 6, 0]
+    [CG iter 17] Added column 20 drone=1  RC=-68.1000  time=182.93  route=[0, 5, 8, 1, 6, 1006, 9, 0]
+    [CG iter 18] Added column 21 drone=1  RC=-28.3633  time=184.24  route=[0, 5, 1005, 1, 8, 10, 9, 1003, 2, 0]
+    [CG iter 19] Added column 22 drone=1  RC=-49.9850  time=144.20  route=[0, 1, 6, 9, 1003, 2, 0]
+    [CG iter 20] Added column 23 drone=1  RC=-110.7800  time=147.20  route=[0, 8, 6, 2, 1003, 9, 0]
+    [CG iter 21] Added column 24 drone=1  RC=-139.5000  time=197.68  route=[0, 3, 5, 1005, 1, 8, 7, 1006, 9, 0]
+    [CG iter 22] Added column 25 drone=1  RC=-36.0325  time=137.18  route=[0, 9, 2, 3, 5, 1005, 0]
+    [CG iter 23] Added column 26 drone=1  RC=-58.2740  time=202.10  route=[0, 9, 6, 8, 1, 1001, 4, 3, 0]
+    [CG iter 24] Added column 27 drone=1  RC=-41.8900  time=88.75  route=[0, 2, 9, 10, 7, 6, 0]
+    [CG iter 25] Added column 28 drone=1  RC=-33.8940  time=129.28  route=[0, 5, 1, 8, 6, 7, 1006, 0]
+    [CG iter 26] Added column 29 drone=1  RC=-18.9600  time=128.90  route=[0, 1, 1001, 5, 4, 0]
+    [CG iter 27] Added column 30 drone=1  RC=-16.6700  time=72.98  route=[0, 1, 8, 6, 0]
+    [CG iter 28] Added column 31 drone=1  RC=-48.5225  time=199.15  route=[0, 1, 8, 10, 9, 1003, 4, 3, 0]
+    [CG iter 29] Added column 32 drone=1  RC=-48.8450  time=144.39  route=[0, 2, 9, 7, 8, 1, 1001, 0]
+    [CG iter 30] Added column 33 drone=1  RC=-18.7550  time=206.19  route=[0, 1, 8, 10, 9, 1003, 4, 5, 0]
+    [CG iter 31] Added column 34 drone=1  RC=-18.0900  time=131.04  route=[0, 1, 10, 9, 7, 1006, 0]
+    [CG iter 32] Added column 35 drone=1  RC=-54.0750  time=127.35  route=[0, 8, 10, 9, 7, 1006, 0]
+    [CG iter 33] Added column 36 drone=1  RC=-23.2850  time=184.26  route=[0, 9, 10, 8, 1, 1001, 5, 3, 0]
+    [CG iter 34] Added column 37 drone=1  RC=-11.0500  time=195.14  route=[0, 9, 10, 8, 1, 1001, 5, 4, 0]
+    [CG iter 35] Added column 38 drone=1  RC=-17.7067  time=136.34  route=[0, 8, 1, 1001, 5, 3, 4, 0]
+    [CG iter 36] Added column 39 drone=1  RC=-21.6767  time=204.42  route=[0, 1, 6, 10, 9, 1003, 4, 3, 0]
+    [CG iter 37] Added column 40 drone=1  RC=-48.1450  time=117.14  route=[0, 8, 10, 2, 7, 6, 0]
+    [CG iter 38] Added column 41 drone=1  RC=-29.6800  time=99.10  route=[0, 7, 10, 8, 1, 6, 0]
+    [CG iter 39] Added column 42 drone=1  RC=-52.5013  time=140.36  route=[0, 2, 9, 10, 8, 1, 1001, 0]
+    [CG iter 40] Added column 43 drone=1  RC=-32.1800  time=208.96  route=[0, 4, 1002, 2, 9, 10, 1004, 8, 1, 6, 0]
+    [CG iter 41] Added column 44 drone=1  RC=-13.2600  time=117.31  route=[0, 2, 10, 8, 1, 6, 0]
+    [CG iter 42] Added column 45 drone=1  RC=-14.1600  time=108.01  route=[0, 5, 8, 6, 0]
+    [CG iter 43] Added column 46 drone=1  RC=-14.1500  time=133.48  route=[0, 6, 8, 1, 5, 3, 1005, 0]
+    [CG iter 44] Added column 47 drone=1  RC=-4.4200  time=112.72  route=[0, 6, 8, 10, 7, 2, 0]
+    [CG iter 45] Added column 48 drone=1  RC=-13.4920  time=100.63  route=[0, 2, 6, 8, 0]
+    [CG iter 46] Added column 49 drone=1  RC=-40.0800  time=154.39  route=[0, 1, 1001, 3, 2, 7, 6, 0]
+    [CG iter 47] Added column 50 drone=1  RC=-39.0667  time=119.80  route=[0, 7, 2, 3, 4, 6, 0]
+    [CG iter 48] Added column 51 drone=1  RC=-9.8900  time=116.01  route=[0, 1, 5, 3, 0]
+    [CG iter 49] Added column 52 drone=1  RC=-21.4700  time=180.21  route=[0, 1, 2, 7, 1006, 4, 3, 0]
+    [CG iter 50] Added column 53 drone=1  RC=-18.1000  time=104.38  route=[0, 7, 3, 4, 5, 0]
+    [CG iter 51] Added column 54 drone=1  RC=-3.8700  time=204.02  route=[0, 1, 3, 4, 1002, 9, 10, 7, 6, 0]
+    [CG iter 52] Added column 55 drone=1  RC=-16.8800  time=144.60  route=[0, 8, 10, 9, 1003, 2, 6, 0]
+    [CG iter 53] Added column 56 drone=1  RC=-3.2800  time=133.02  route=[0, 8, 10, 9, 7, 1006, 6, 0]
+    [CG iter 54] Added column 57 drone=1  RC=-2.0600  time=92.33  route=[0, 8, 10, 7, 6, 0]
+    [CG iter 55] Added column 58 drone=1  RC=-7.2650  time=127.23  route=[0, 6, 8, 10, 9, 1006, 0]
+    [CG iter 56] Added column 59 drone=1  RC=-13.7150  time=85.38  route=[0, 6, 10, 9, 2, 0]
+    [CG iter 57] Added column 60 drone=1  RC=-15.1933  time=182.00  route=[0, 7, 9, 10, 1, 1001, 5, 3, 0]
+    [CG iter 58] Added column 61 drone=1  RC=-14.5733  time=80.75  route=[0, 1, 7, 0]
+    [CG iter 59] Added column 62 drone=1  RC=-8.2067  time=85.53  route=[0, 7, 10, 9, 2, 0]
+    [CG iter 60] Added column 63 drone=1  RC=-3.3500  time=92.80  route=[0, 1, 10, 7, 0]
+    [CG iter 61] Added column 64 drone=1  RC=-3.6100  time=200.85  route=[0, 1, 5, 3, 4, 1002, 9, 10, 0]
+    [CG iter 62] Added column 65 drone=1  RC=-1.7400  time=133.25  route=[0, 5, 1005, 8, 10, 7, 0]
+    [CG iter 63] Added column 66 drone=1  RC=-12.5100  time=160.04  route=[0, 10, 8, 1, 1001, 5, 3, 4, 0]
+    [CG iter 64] Added column 67 drone=1  RC=-19.6500  time=109.46  route=[0, 2, 3, 4, 5, 0]
+    [CG iter 65] Added column 68 drone=1  RC=-6.6000  time=119.60  route=[0, 5, 1, 6, 7, 0]
+  LP obj: 225.0900  |  pool: 68
+  Node 1: INTEGER  obj=225.0900
+  *** New incumbent: 225.0900 ***
+
+=================================================================
+  B&P (LABELING) COMPLETE  |  status: optimal
+  Nodes explored : 1
+  Wall time      : 0.77s
+  Best UB (obj)  : 225.0900
+  Best LB        : 225.0900
+  Optimality gap : 0.0000 (0.00%)
+=================================================================
+
+  Drone 6: Route 27 -> [0, 2, 9, 10, 7, 6, 0]  time=88.75
+  Drone 6: Route 38 -> [0, 8, 1, 1001, 5, 3, 4, 0]  time=136.34
+[REPORT][BP_Labeling] columns=68 | nodes=1 | UB=225.09000000000003 | LB=225.09000000000003 | gap=0.0
+BP_Labeling runtime: 1.27s, objective: 225.09000000000003, LB: 225.09000000000003, gap: 0.0, status: optimal, nodes: 1, depot_revisit_time: 38.31, absm_visit_time: 42.21

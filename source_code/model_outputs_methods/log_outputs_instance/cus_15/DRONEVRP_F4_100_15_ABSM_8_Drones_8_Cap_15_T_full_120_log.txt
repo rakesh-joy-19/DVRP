@@ -1,0 +1,1247 @@
+CASE CONFIGURATION: Customers = 15, ABSMs = 8, Drones = 8, Capacity = 15 pounds, Flight time with full energy = 120 minutes, Planning Horizon = 300
+Greedy route 1: [0, 5, 15, 9, 8, 13, 10, 0]
+Total time: 117.07
+Greedy route 2: [0, 4, 1, 7, 14, 1001, 12, 0]
+Total time: 198.37
+Greedy route 3: [0, 11, 2, 1001, 6, 0]
+Total time: 171.16
+Greedy route 4: [0, 3, 0]
+Total time: 68.24
+Total greedy solution time: 554.84
+
+====================================================================================================
+Solution Method: Branch and Price (Labeling)
+====================================================================================================
+
+=================================================================
+  BRANCH AND PRICE (LABELING)  |  DRONEVRP_F4_100_15_ABSM_8_Drones_8_Cap_15_T_full_120
+  time_limit: 3600s
+=================================================================
+
+[Node 1] depth=0  forbidden=0  required=0  forced_cd=0  blocked_cd=0  pool=4  ub=inf  t=0.0s
+    [CG iter 0] Added column 5 drone=1  RC=-362.4500  time=192.39  route=[0, 4, 2, 1004, 15, 3, 1003, 0]
+    [CG iter 1] Added column 6 drone=1  RC=-299.7900  time=208.04  route=[0, 14, 2, 1004, 9, 3, 1003, 0]
+    [CG iter 2] Added column 7 drone=1  RC=-362.6100  time=139.64  route=[0, 7, 2, 11, 1005, 8, 0]
+    [CG iter 3] Added column 8 drone=1  RC=-258.1000  time=205.77  route=[0, 9, 4, 6, 1006, 11, 7, 0]
+    [CG iter 4] Added column 9 drone=1  RC=-270.1500  time=126.36  route=[0, 15, 11, 14, 1008, 7, 0]
+    [CG iter 5] Added column 10 drone=1  RC=-790.6800  time=162.92  route=[0, 12, 11, 4, 1005, 9, 0]
+    [CG iter 6] Added column 11 drone=1  RC=-447.7300  time=183.77  route=[0, 8, 6, 12, 3, 1003, 4, 15, 0]
+    [CG iter 7] Added column 12 drone=1  RC=-303.3369  time=242.60  route=[0, 12, 9, 10, 3, 1003, 6, 1006, 7, 0]
+    [CG iter 8] Added column 13 drone=1  RC=-197.2600  time=182.81  route=[0, 10, 4, 11, 1004, 14, 0]
+    [CG iter 9] Added column 14 drone=1  RC=-133.7584  time=113.54  route=[0, 1, 11, 4, 9, 0]
+    [CG iter 10] Added column 15 drone=1  RC=-198.2237  time=95.85  route=[0, 13, 3, 12, 4, 0]
+    [CG iter 11] Added column 16 drone=1  RC=-272.8490  time=100.32  route=[0, 5, 4, 3, 12, 0]
+    [CG iter 12] Added column 17 drone=1  RC=-129.0240  time=228.31  route=[0, 6, 3, 10, 1007, 7, 14, 0]
+    [CG iter 13] Added column 18 drone=1  RC=-272.0252  time=217.60  route=[0, 1, 2, 14, 1008, 10, 1003, 12, 0]
+    [CG iter 14] Added column 19 drone=1  RC=-207.0035  time=113.85  route=[0, 1, 2, 7, 5, 0]
+    [CG iter 15] Added column 20 drone=1  RC=-398.3141  time=251.17  route=[0, 8, 14, 1, 1005, 6, 1006, 12, 9, 0]
+    [CG iter 16] Added column 21 drone=1  RC=-117.1303  time=138.67  route=[0, 14, 11, 1, 1005, 8, 0]
+    [CG iter 17] Added column 22 drone=1  RC=-96.0028  time=125.29  route=[0, 14, 2, 1004, 11, 4, 0]
+    [CG iter 18] Added column 23 drone=1  RC=-116.2089  time=157.67  route=[0, 6, 3, 1003, 12, 9, 15, 5, 0]
+    [CG iter 19] Added column 24 drone=1  RC=-74.0081  time=119.68  route=[0, 1, 2, 14, 7, 0]
+    [CG iter 20] Added column 25 drone=1  RC=-147.6266  time=201.38  route=[0, 6, 12, 10, 1007, 1, 11, 0]
+    [CG iter 21] Added column 26 drone=1  RC=-75.6414  time=152.08  route=[0, 6, 3, 13, 10, 1007, 8, 0]
+    [CG iter 22] Added column 27 drone=1  RC=-47.8459  time=200.67  route=[0, 6, 12, 4, 1005, 7, 14, 5, 0]
+    [CG iter 23] Added column 28 drone=1  RC=-67.2350  time=156.37  route=[0, 4, 6, 12, 1003, 3, 10, 9, 0]
+    [CG iter 24] Added column 29 drone=1  RC=-45.4500  time=87.39  route=[0, 11, 1, 5, 8, 0]
+    [CG iter 25] Added column 30 drone=1  RC=-48.8521  time=186.74  route=[0, 6, 4, 15, 1002, 1, 7, 0]
+    [CG iter 26] Added column 31 drone=1  RC=-70.1940  time=168.86  route=[0, 6, 12, 1003, 13, 9, 8, 15, 0]
+    [CG iter 27] Added column 32 drone=1  RC=-77.4925  time=89.72  route=[0, 15, 1, 11, 4, 0]
+    [CG iter 28] Added column 33 drone=1  RC=-67.9672  time=119.45  route=[0, 12, 13, 10, 8, 15, 5, 0]
+    [CG iter 29] Added column 34 drone=1  RC=-49.8404  time=184.76  route=[0, 11, 6, 12, 1003, 13, 9, 0]
+    [CG iter 30] Added column 35 drone=1  RC=-23.6903  time=81.06  route=[0, 11, 7, 5, 0]
+    [CG iter 31] Added column 36 drone=1  RC=-36.9521  time=115.40  route=[0, 11, 2, 14, 7, 0]
+    [CG iter 32] Added column 37 drone=1  RC=-32.8384  time=179.87  route=[0, 6, 12, 13, 1007, 9, 5, 4, 0]
+    [CG iter 33] Added column 38 drone=1  RC=-41.4200  time=157.22  route=[0, 4, 6, 12, 8, 9, 1007, 15, 5, 0]
+    [CG iter 34] Added column 39 drone=1  RC=-32.6453  time=59.64  route=[0, 5, 1, 4, 0]
+    [CG iter 35] Added column 40 drone=1  RC=-25.3367  time=102.27  route=[0, 14, 11, 1, 0]
+    [CG iter 36] Added column 41 drone=1  RC=-10.8300  time=149.82  route=[0, 6, 3, 13, 10, 1007, 9, 0]
+    [CG iter 37] Added column 42 drone=1  RC=-12.8033  time=102.80  route=[0, 3, 13, 10, 9, 8, 0]
+    [CG iter 38] Added column 43 drone=1  RC=-7.0361  time=123.99  route=[0, 1, 14, 2, 1004, 5, 0]
+    [CG iter 39] Added column 44 drone=1  RC=-8.1070  time=92.60  route=[0, 1, 14, 7, 5, 0]
+    [CG iter 40] Added column 45 drone=1  RC=-8.0456  time=149.69  route=[0, 6, 3, 12, 1003, 13, 8, 0]
+    [CG iter 41] Added column 46 drone=1  RC=-6.8475  time=86.34  route=[0, 1, 11, 5, 15, 0]
+    [CG iter 42] Added column 47 drone=1  RC=-4.6718  time=157.91  route=[0, 6, 3, 13, 10, 1007, 15, 0]
+    [CG iter 43] Added column 48 drone=1  RC=-3.5200  time=123.85  route=[0, 1, 14, 2, 1004, 4, 0]
+    [CG iter 44] Added column 49 drone=1  RC=-2.0115  time=85.68  route=[0, 1, 5, 15, 9, 8, 0]
+  LP obj: 377.8192  |  pool: 49
+  Branching on transition (0, 1)  phi=0.4737
+
+[Node 2] depth=1  forbidden=1  required=0  forced_cd=0  blocked_cd=0  pool=40  ub=inf  t=1.2s
+    [CG iter 0] Added column 50 drone=1  RC=-203.9427  time=170.25  route=[0, 2, 1, 1002, 15, 12, 0]
+    [CG iter 1] Added column 51 drone=1  RC=-58.7467  time=110.85  route=[0, 15, 1, 14, 7, 0]
+    [CG iter 2] Added column 52 drone=1  RC=-48.8014  time=117.78  route=[0, 2, 14, 1, 5, 0]
+    [CG iter 3] Added column 53 drone=1  RC=-53.9932  time=112.44  route=[0, 2, 7, 1, 5, 0]
+    [CG iter 4] Added column 54 drone=1  RC=-6.0100  time=143.68  route=[0, 6, 12, 3, 1003, 13, 8, 0]
+    [CG iter 5] Added column 55 drone=1  RC=-16.3600  time=105.80  route=[0, 15, 9, 13, 3, 12, 0]
+    [CG iter 6] Added column 56 drone=1  RC=-13.4083  time=87.90  route=[0, 5, 1, 15, 9, 8, 0]
+    [CG iter 7] Added column 57 drone=1  RC=-8.7100  time=95.46  route=[0, 4, 1, 7, 15, 0]
+    [CG iter 8] Added column 58 drone=1  RC=-5.5853  time=145.90  route=[0, 4, 6, 12, 3, 1003, 13, 0]
+    [CG iter 9] Added column 59 drone=1  RC=-18.6045  time=169.42  route=[0, 4, 6, 1006, 12, 10, 13, 8, 0]
+    [CG iter 10] Added column 60 drone=1  RC=-1.4478  time=157.82  route=[0, 6, 12, 3, 1003, 13, 10, 0]
+    [CG iter 11] Added column 61 drone=1  RC=-1.9717  time=77.66  route=[0, 4, 1, 5, 15, 0]
+    [CG iter 12] Added column 62 drone=1  RC=-2.3000  time=106.64  route=[0, 4, 1, 14, 7, 0]
+    [CG iter 13] Added column 63 drone=1  RC=-2.1550  time=82.83  route=[0, 4, 1, 7, 5, 0]
+    [CG iter 14] Added column 64 drone=1  RC=-2.2200  time=69.48  route=[0, 4, 11, 1, 0]
+  LP obj: 377.2300  |  pool: 55
+  Branching on transition (10, 9)  phi=0.4000
+
+[Node 4] depth=2  forbidden=2  required=0  forced_cd=0  blocked_cd=0  pool=53  ub=inf  t=1.6s
+    [CG iter 0] Added column 65 drone=1  RC=-84.3463  time=162.41  route=[0, 10, 3, 12, 9, 1007, 8, 4, 0]
+    [CG iter 1] Added column 66 drone=1  RC=-33.8314  time=160.42  route=[0, 4, 6, 12, 3, 1003, 10, 8, 0]
+    [CG iter 2] Added column 67 drone=1  RC=-8.7150  time=161.70  route=[0, 4, 6, 12, 1003, 3, 10, 1007, 9, 0]
+    [CG iter 3] Added column 68 drone=1  RC=-1.2667  time=99.84  route=[0, 4, 1, 15, 9, 8, 0]
+  LP obj: 379.1913  |  pool: 57
+  Branching on transition (1003, 13)  phi=0.4783
+
+[Node 5] depth=2  forbidden=1  required=1  forced_cd=0  blocked_cd=0  pool=55  ub=inf  t=1.7s
+    [CG iter 0] Added column 69 drone=1  RC=-150.2153  time=169.73  route=[0, 13, 12, 6, 1006, 15, 5, 0]
+    [CG iter 1] Added column 70 drone=1  RC=-98.9867  time=167.18  route=[0, 8, 12, 6, 4, 1005, 1, 15, 0]
+    [CG iter 2] Added column 71 drone=1  RC=-23.0462  time=119.81  route=[0, 12, 13, 8, 5, 1, 0]
+    [CG iter 3] Added column 72 drone=1  RC=-21.1100  time=166.79  route=[0, 6, 12, 1003, 13, 10, 15, 5, 0]
+    [CG iter 4] Added column 73 drone=1  RC=-17.8375  time=160.50  route=[0, 6, 12, 1003, 13, 8, 15, 5, 0]
+    [CG iter 5] Added column 74 drone=1  RC=-31.3600  time=64.14  route=[0, 5, 1, 11, 0]
+    [CG iter 6] Added column 75 drone=1  RC=-27.0100  time=165.87  route=[0, 13, 12, 6, 1006, 4, 1, 0]
+    [CG iter 7] Added column 76 drone=1  RC=-6.3234  time=61.63  route=[0, 15, 5, 1, 0]
+    [CG iter 8] Added column 77 drone=1  RC=-6.4071  time=94.70  route=[0, 5, 1, 14, 7, 0]
+    [CG iter 9] Added column 78 drone=1  RC=-2.7471  time=113.30  route=[0, 4, 6, 12, 8, 0]
+    [CG iter 10] Added column 79 drone=1  RC=-0.9850  time=83.52  route=[0, 5, 1, 7, 15, 0]
+  LP obj: 380.0720  |  pool: 66
+  Branching on transition (9, 0)  phi=0.4000
+
+[Node 3] depth=1  forbidden=0  required=1  forced_cd=0  blocked_cd=0  pool=49  ub=inf  t=2.1s
+    [CG iter 0] Added column 80 drone=1  RC=-37.7800  time=158.15  route=[0, 4, 6, 1006, 12, 13, 10, 8, 0]
+    [CG iter 1] Added column 81 drone=1  RC=-7.6133  time=138.96  route=[0, 5, 4, 6, 3, 1003, 12, 0]
+    [CG iter 2] Added column 82 drone=1  RC=-6.1250  time=60.13  route=[0, 4, 5, 15, 0]
+    [CG iter 3] Added column 83 drone=1  RC=-5.9200  time=145.90  route=[0, 4, 6, 12, 3, 1003, 13, 0]
+    [CG iter 4] Added column 84 drone=1  RC=-6.4147  time=109.63  route=[0, 5, 15, 8, 13, 10, 9, 0]
+    [CG iter 5] Added column 85 drone=1  RC=-10.7238  time=150.33  route=[0, 4, 6, 3, 1003, 12, 8, 15, 0]
+    [CG iter 6] Added column 86 drone=1  RC=-1.0745  time=117.78  route=[0, 5, 1, 14, 2, 0]
+    [CG iter 7] Added column 87 drone=1  RC=-0.3057  time=64.14  route=[0, 5, 1, 11, 0]
+  LP obj: 373.4730  |  pool: 57
+  Branching on transition (3, 1003)  phi=0.5000
+
+[Node 10] depth=2  forbidden=1  required=1  forced_cd=0  blocked_cd=0  pool=49  ub=inf  t=2.4s
+    [CG iter 0] Added column 88 drone=1  RC=-5.3067  time=151.39  route=[0, 5, 15, 8, 3, 12, 6, 1006, 0]
+    [CG iter 1] Added column 89 drone=1  RC=-15.4813  time=139.55  route=[0, 4, 6, 12, 1003, 3, 13, 0]
+    [CG iter 2] Added column 90 drone=1  RC=-14.5524  time=154.48  route=[0, 4, 6, 12, 1003, 3, 10, 8, 0]
+    [CG iter 3] Added column 91 drone=1  RC=-16.8736  time=107.02  route=[0, 4, 11, 14, 7, 0]
+    [CG iter 4] Added column 92 drone=1  RC=-6.9418  time=117.01  route=[0, 4, 11, 2, 7, 0]
+    [CG iter 5] Added column 93 drone=1  RC=-4.6052  time=24.16  route=[0, 4, 0]
+    [CG iter 6] Added column 94 drone=1  RC=-1.6736  time=103.12  route=[0, 4, 11, 7, 15, 0]
+    [CG iter 7] Added column 95 drone=1  RC=-8.9800  time=86.92  route=[0, 7, 1, 5, 15, 0]
+    [CG iter 8] Added column 96 drone=1  RC=-4.5136  time=79.86  route=[0, 1, 7, 11, 0]
+    [CG iter 9] Added column 97 drone=1  RC=-12.8500  time=112.64  route=[0, 15, 10, 13, 3, 12, 0]
+  LP obj: 369.4736  |  pool: 59
+  Branching on transition (13, 10)  phi=0.5455
+
+[Node 12] depth=3  forbidden=2  required=1  forced_cd=0  blocked_cd=0  pool=51  ub=inf  t=2.7s
+    [CG iter 0] Added column 98 drone=1  RC=-238.5833  time=113.30  route=[0, 10, 13, 8, 9, 5, 0]
+    [CG iter 1] Added column 99 drone=1  RC=-76.8954  time=194.27  route=[0, 6, 3, 13, 1003, 10, 15, 0]
+    [CG iter 2] Added column 100 drone=1  RC=-22.8200  time=208.20  route=[0, 6, 1006, 4, 10, 13, 1007, 9, 15, 0]
+    [CG iter 3] Added column 101 drone=1  RC=-25.7627  time=165.20  route=[0, 6, 3, 13, 1007, 10, 8, 0]
+    [CG iter 4] Added column 102 drone=1  RC=-13.5446  time=180.32  route=[0, 4, 6, 1006, 10, 13, 9, 8, 0]
+    [CG iter 5] Added column 103 drone=1  RC=-29.3800  time=159.94  route=[0, 5, 15, 10, 13, 1003, 6, 0]
+    [CG iter 6] Added column 104 drone=1  RC=-2.6050  time=69.48  route=[0, 4, 11, 1, 0]
+  LP obj: 379.0433  |  pool: 58
+  Branching on transition (1, 5)  phi=0.4667
+
+[Node 13] depth=3  forbidden=1  required=2  forced_cd=0  blocked_cd=0  pool=59  ub=inf  t=2.9s
+    [CG iter 0] Added column 105 drone=1  RC=-72.1700  time=100.95  route=[0, 12, 3, 9, 15, 0]
+    [CG iter 1] Added column 106 drone=1  RC=-20.1129  time=117.25  route=[0, 4, 6, 3, 12, 0]
+    [CG iter 2] Added column 107 drone=1  RC=-25.2536  time=105.27  route=[0, 12, 3, 13, 9, 5, 0]
+    [CG iter 3] Added column 108 drone=1  RC=-7.8036  time=100.42  route=[0, 12, 3, 9, 5, 0]
+    [CG iter 4] Added column 109 drone=1  RC=-6.9314  time=104.19  route=[0, 12, 3, 9, 15, 5, 0]
+    [CG iter 5] Added column 110 drone=1  RC=-15.7445  time=105.80  route=[0, 12, 3, 13, 9, 15, 0]
+    [CG iter 6] Added column 111 drone=1  RC=-8.2468  time=95.96  route=[0, 11, 2, 1, 0]
+    [CG iter 7] Added column 112 drone=1  RC=-1.0555  time=99.68  route=[0, 11, 2, 4, 0]
+  LP obj: 376.2127  |  pool: 67
+  Branching on transition (15, 8)  phi=0.4545
+
+[Node 11] depth=2  forbidden=0  required=2  forced_cd=0  blocked_cd=0  pool=57  ub=inf  t=3.2s
+    [CG iter 0] Added column 113 drone=1  RC=-151.3484  time=182.96  route=[0, 8, 10, 13, 6, 1006, 11, 0]
+    [CG iter 1] Added column 114 drone=1  RC=-78.9430  time=127.34  route=[0, 10, 8, 1005, 11, 0]
+    [CG iter 2] Added column 115 drone=1  RC=-32.6733  time=74.40  route=[0, 10, 9, 8, 0]
+    [CG iter 3] Added column 116 drone=1  RC=-75.7450  time=181.73  route=[0, 10, 15, 1002, 7, 2, 4, 0]
+    [CG iter 4] Added column 117 drone=1  RC=-56.8238  time=107.91  route=[0, 10, 15, 1, 0]
+    [CG iter 5] Added column 118 drone=1  RC=-44.8775  time=82.67  route=[0, 10, 9, 15, 0]
+    [CG iter 6] Added column 119 drone=1  RC=-27.1690  time=83.92  route=[0, 10, 13, 8, 0]
+    [CG iter 7] Added column 120 drone=1  RC=-18.7130  time=110.82  route=[0, 10, 13, 3, 4, 0]
+    [CG iter 8] Added column 121 drone=1  RC=-34.6320  time=147.39  route=[0, 10, 13, 1003, 6, 4, 0]
+    [CG iter 9] Added column 122 drone=1  RC=-19.9830  time=106.86  route=[0, 4, 10, 9, 15, 5, 0]
+    [CG iter 10] Added column 123 drone=1  RC=-6.3310  time=109.90  route=[0, 10, 9, 15, 5, 1, 0]
+    [CG iter 11] Added column 124 drone=1  RC=-4.1480  time=85.91  route=[0, 10, 9, 15, 5, 0]
+  LP obj: 390.9425  |  pool: 69
+  Branching on transition (1, 2)  phi=0.5000
+
+[Node 16] depth=4  forbidden=2  required=2  forced_cd=0  blocked_cd=0  pool=65  ub=inf  t=3.6s
+    [CG iter 0] Added column 125 drone=1  RC=-5.7100  time=106.12  route=[0, 4, 12, 3, 13, 9, 0]
+    [CG iter 1] Added column 126 drone=1  RC=-15.5133  time=155.61  route=[0, 4, 6, 12, 1003, 3, 9, 15, 0]
+    [CG iter 2] Added column 127 drone=1  RC=-6.0900  time=107.95  route=[0, 4, 2, 11, 5, 0]
+    [CG iter 3] Added column 128 drone=1  RC=-0.1650  time=111.38  route=[0, 4, 12, 3, 9, 5, 0]
+  LP obj: 377.3517  |  pool: 69
+  Branching on transition (3, 13)  phi=0.5000
+
+[Node 17] depth=4  forbidden=1  required=3  forced_cd=0  blocked_cd=0  pool=67  ub=inf  t=3.7s
+  Node 17: INFEASIBLE
+
+[Node 20] depth=5  forbidden=3  required=2  forced_cd=0  blocked_cd=0  pool=61  ub=inf  t=3.7s
+    [CG iter 0] Added column 129 drone=1  RC=-134.5600  time=195.26  route=[0, 3, 6, 1006, 11, 14, 0]
+    [CG iter 1] Added column 130 drone=1  RC=-27.2491  time=107.15  route=[0, 3, 12, 13, 9, 0]
+    [CG iter 2] Added column 131 drone=1  RC=-26.0427  time=98.10  route=[0, 3, 12, 8, 9, 0]
+    [CG iter 3] Added column 132 drone=1  RC=-23.5118  time=158.31  route=[0, 3, 12, 6, 1006, 11, 0]
+    [CG iter 4] Added column 133 drone=1  RC=-17.7667  time=161.57  route=[0, 3, 6, 1003, 13, 9, 8, 0]
+    [CG iter 5] Added column 134 drone=1  RC=-17.2133  time=166.16  route=[0, 3, 6, 1003, 13, 10, 9, 0]
+    [CG iter 6] Added column 135 drone=1  RC=-33.5567  time=86.38  route=[0, 8, 3, 4, 0]
+    [CG iter 7] Added column 136 drone=1  RC=-4.6900  time=112.22  route=[0, 3, 12, 13, 10, 8, 0]
+    [CG iter 8] Added column 137 drone=1  RC=-3.8340  time=159.44  route=[0, 4, 6, 12, 1003, 13, 9, 5, 0]
+    [CG iter 9] Added column 138 drone=1  RC=-1.9380  time=69.48  route=[0, 4, 11, 1, 0]
+    [CG iter 10] Added column 139 drone=1  RC=-1.0520  time=144.97  route=[0, 4, 6, 12, 1003, 3, 9, 0]
+  LP obj: 383.1157  |  pool: 72
+  Branching on transition (11, 2)  phi=0.5714
+
+[Node 21] depth=5  forbidden=2  required=3  forced_cd=0  blocked_cd=0  pool=69  ub=inf  t=4.1s
+  Node 21: INFEASIBLE
+
+[Node 14] depth=4  forbidden=3  required=1  forced_cd=0  blocked_cd=0  pool=55  ub=inf  t=4.1s
+    [CG iter 0] Added column 140 drone=1  RC=-84.8233  time=116.26  route=[0, 3, 13, 9, 8, 15, 0]
+    [CG iter 1] Added column 141 drone=1  RC=-6.6047  time=82.83  route=[0, 4, 1, 7, 5, 0]
+    [CG iter 2] Added column 142 drone=1  RC=-27.4287  time=117.74  route=[0, 15, 9, 10, 13, 8, 4, 0]
+    [CG iter 3] Added column 143 drone=1  RC=-22.1723  time=114.38  route=[0, 5, 8, 9, 10, 13, 12, 0]
+    [CG iter 4] Added column 144 drone=1  RC=-14.0031  time=162.88  route=[0, 5, 8, 9, 10, 13, 1003, 6, 0]
+    [CG iter 5] Added column 145 drone=1  RC=-15.6987  time=61.69  route=[0, 5, 15, 9, 8, 0]
+    [CG iter 6] Added column 146 drone=1  RC=-11.4844  time=95.84  route=[0, 3, 13, 9, 8, 0]
+    [CG iter 7] Added column 147 drone=1  RC=-20.6536  time=99.85  route=[0, 5, 15, 9, 10, 13, 8, 0]
+    [CG iter 8] Added column 148 drone=1  RC=-21.7467  time=98.03  route=[0, 2, 11, 1, 0]
+    [CG iter 9] Added column 149 drone=1  RC=-16.2267  time=154.40  route=[0, 6, 1006, 3, 13, 9, 8, 0]
+    [CG iter 10] Added column 150 drone=1  RC=-9.0967  time=99.68  route=[0, 11, 2, 4, 0]
+    [CG iter 11] Added column 151 drone=1  RC=-18.0333  time=97.53  route=[0, 8, 9, 13, 3, 12, 0]
+    [CG iter 12] Added column 152 drone=1  RC=-25.3136  time=152.15  route=[0, 8, 9, 10, 13, 12, 6, 1006, 0]
+    [CG iter 13] Added column 153 drone=1  RC=-5.7900  time=107.95  route=[0, 4, 2, 11, 5, 0]
+    [CG iter 14] Added column 154 drone=1  RC=-0.8785  time=117.25  route=[0, 4, 6, 3, 12, 0]
+  LP obj: 368.0250  |  pool: 70
+  Branching on transition (11, 2)  phi=0.5000
+
+[Node 24] depth=5  forbidden=4  required=1  forced_cd=0  blocked_cd=0  pool=66  ub=inf  t=4.5s
+    [CG iter 0] Added column 155 drone=1  RC=-13.8594  time=157.08  route=[0, 6, 3, 13, 1007, 9, 15, 0]
+    [CG iter 1] Added column 156 drone=1  RC=-31.5177  time=117.55  route=[0, 11, 1004, 2, 14, 7, 0]
+  LP obj: 369.1000  |  pool: 68
+  Branching on transition (1004, 2)  phi=0.5000
+
+[Node 25] depth=5  forbidden=3  required=2  forced_cd=0  blocked_cd=0  pool=70  ub=inf  t=4.6s
+  Node 25: INFEASIBLE
+
+[Node 26] depth=6  forbidden=5  required=1  forced_cd=0  blocked_cd=0  pool=67  ub=inf  t=4.6s
+    [CG iter 0] Added column 157 drone=1  RC=-14.2985  time=130.97  route=[0, 11, 14, 2, 1004, 5, 0]
+    [CG iter 1] Added column 158 drone=1  RC=-21.6082  time=132.49  route=[0, 11, 7, 14, 2, 1004, 0]
+    [CG iter 2] Added column 159 drone=1  RC=-12.3200  time=142.08  route=[0, 6, 1003, 3, 13, 9, 8, 0]
+  LP obj: 374.0657  |  pool: 70
+  Branching on transition (2, 1004)  phi=0.5000
+
+[Node 27] depth=6  forbidden=4  required=2  forced_cd=0  blocked_cd=0  pool=68  ub=inf  t=4.7s
+  Node 27: INFEASIBLE
+
+[Node 28] depth=7  forbidden=6  required=1  forced_cd=0  blocked_cd=0  pool=65  ub=inf  t=4.7s
+    [CG iter 0] Added column 160 drone=1  RC=-34.2989  time=124.33  route=[0, 11, 14, 2, 1005, 0]
+    [CG iter 1] Added column 161 drone=1  RC=-12.6490  time=99.58  route=[0, 11, 14, 7, 5, 0]
+    [CG iter 2] Added column 162 drone=1  RC=-5.7164  time=117.74  route=[0, 11, 7, 15, 9, 8, 0]
+    [CG iter 3] Added column 163 drone=1  RC=-7.8283  time=112.21  route=[0, 11, 14, 7, 15, 0]
+  LP obj: 379.0350  |  pool: 69
+  Branching on transition (2, 14)  phi=0.5000
+
+[Node 29] depth=7  forbidden=5  required=2  forced_cd=0  blocked_cd=0  pool=70  ub=inf  t=4.9s
+    [CG iter 0] Added column 164 drone=1  RC=-21.0590  time=103.48  route=[0, 1, 7, 15, 9, 8, 0]
+    [CG iter 1] Added column 165 drone=1  RC=-11.2920  time=163.75  route=[0, 6, 12, 1003, 3, 10, 9, 15, 0]
+    [CG iter 2] Added column 166 drone=1  RC=-9.1380  time=137.33  route=[0, 6, 12, 1003, 3, 13, 8, 0]
+    [CG iter 3] Added column 167 drone=1  RC=-12.9400  time=82.67  route=[0, 1, 7, 15, 5, 0]
+    [CG iter 4] Added column 168 drone=1  RC=-4.6273  time=115.59  route=[0, 5, 15, 9, 10, 3, 12, 0]
+    [CG iter 5] Added column 169 drone=1  RC=-2.0700  time=95.96  route=[0, 1, 2, 11, 0]
+    [CG iter 6] Added column 170 drone=1  RC=-1.3080  time=146.56  route=[0, 6, 12, 1003, 3, 13, 9, 0]
+  LP obj: 379.6480  |  pool: 77
+  Branching on transition (9, 0)  phi=0.4000
+
+[Node 30] depth=8  forbidden=7  required=1  forced_cd=0  blocked_cd=0  pool=67  ub=inf  t=5.1s
+    [CG iter 0] Added column 171 drone=1  RC=-7.8221  time=58.45  route=[0, 8, 9, 15, 0]
+    [CG iter 1] Added column 172 drone=1  RC=-5.0330  time=138.64  route=[0, 2, 11, 14, 1008, 7, 0]
+    [CG iter 2] Added column 173 drone=1  RC=-0.2850  time=102.80  route=[0, 8, 9, 10, 13, 3, 0]
+  LP obj: 396.6530  |  pool: 70
+  Branching on transition (15, 0)  phi=0.4242
+
+[Node 31] depth=8  forbidden=6  required=2  forced_cd=0  blocked_cd=0  pool=69  ub=inf  t=5.2s
+    [CG iter 0] Added column 174 drone=1  RC=-159.9275  time=112.28  route=[0, 11, 4, 8, 15, 5, 0]
+    [CG iter 1] Added column 175 drone=1  RC=-95.2400  time=178.48  route=[0, 11, 5, 1005, 6, 3, 0]
+    [CG iter 2] Added column 176 drone=1  RC=-39.7591  time=63.11  route=[0, 11, 4, 0]
+    [CG iter 3] Added column 177 drone=1  RC=-24.2407  time=154.73  route=[0, 11, 1006, 6, 3, 12, 0]
+    [CG iter 4] Added column 178 drone=1  RC=-34.5017  time=71.38  route=[0, 5, 11, 4, 0]
+    [CG iter 5] Added column 179 drone=1  RC=-4.2100  time=104.02  route=[0, 11, 5, 15, 9, 8, 0]
+    [CG iter 6] Added column 180 drone=1  RC=-1.6450  time=96.93  route=[0, 11, 7, 15, 5, 0]
+    [CG iter 7] Added column 181 drone=1  RC=-7.5875  time=156.69  route=[0, 11, 4, 6, 1003, 3, 0]
+    [CG iter 8] Added column 182 drone=1  RC=-15.7925  time=89.40  route=[0, 15, 5, 11, 4, 0]
+  LP obj: 387.0750  |  pool: 78
+  Branching on transition (0, 4)  phi=0.5000
+
+[Node 15] depth=4  forbidden=2  required=2  forced_cd=0  blocked_cd=0  pool=58  ub=inf  t=5.6s
+  Node 15: INFEASIBLE
+
+[Node 6] depth=3  forbidden=3  required=0  forced_cd=0  blocked_cd=0  pool=51  ub=inf  t=5.6s
+    [CG iter 0] Added column 183 drone=1  RC=-7.7139  time=149.83  route=[0, 6, 12, 4, 1005, 1, 5, 0]
+    [CG iter 1] Added column 184 drone=1  RC=-7.2400  time=94.70  route=[0, 5, 1, 14, 7, 0]
+    [CG iter 2] Added column 185 drone=1  RC=-13.0989  time=116.17  route=[0, 2, 14, 7, 1, 0]
+    [CG iter 3] Added column 186 drone=1  RC=-8.6621  time=64.14  route=[0, 5, 1, 11, 0]
+    [CG iter 4] Added column 187 drone=1  RC=-3.6925  time=117.25  route=[0, 4, 6, 3, 12, 0]
+    [CG iter 5] Added column 188 drone=1  RC=-3.3717  time=129.91  route=[0, 4, 6, 3, 1003, 12, 8, 0]
+  LP obj: 375.0633  |  pool: 57
+  Branching on transition (5, 15)  phi=0.3333
+
+[Node 38] depth=4  forbidden=4  required=0  forced_cd=0  blocked_cd=0  pool=55  ub=inf  t=5.8s
+  LP obj: 375.5433  |  pool: 55
+  Branching on transition (15, 5)  phi=0.5000
+
+[Node 39] depth=4  forbidden=3  required=1  forced_cd=0  blocked_cd=0  pool=57  ub=inf  t=5.8s
+    [CG iter 0] Added column 189 drone=1  RC=-182.5660  time=176.74  route=[0, 9, 12, 3, 1003, 6, 1, 0]
+    [CG iter 1] Added column 190 drone=1  RC=-62.6862  time=98.03  route=[0, 2, 11, 1, 0]
+    [CG iter 2] Added column 191 drone=1  RC=-58.8962  time=85.34  route=[0, 7, 1, 11, 0]
+    [CG iter 3] Added column 192 drone=1  RC=-35.2072  time=148.25  route=[0, 12, 6, 1006, 11, 1, 0]
+    [CG iter 4] Added column 193 drone=1  RC=-49.7520  time=112.22  route=[0, 3, 12, 13, 10, 8, 0]
+    [CG iter 5] Added column 194 drone=1  RC=-7.7914  time=60.05  route=[0, 11, 1, 0]
+    [CG iter 6] Added column 195 drone=1  RC=-6.3700  time=156.32  route=[0, 6, 12, 13, 3, 1003, 8, 0]
+    [CG iter 7] Added column 196 drone=1  RC=-4.6700  time=149.64  route=[0, 6, 12, 13, 1007, 9, 8, 0]
+    [CG iter 8] Added column 197 drone=1  RC=-35.3900  time=97.53  route=[0, 12, 3, 13, 9, 8, 0]
+    [CG iter 9] Added column 198 drone=1  RC=-9.5500  time=175.02  route=[0, 6, 12, 3, 1003, 10, 1007, 9, 15, 0]
+    [CG iter 10] Added column 199 drone=1  RC=-17.8000  time=167.12  route=[0, 6, 3, 1003, 12, 10, 1007, 9, 8, 0]
+    [CG iter 11] Added column 200 drone=1  RC=-6.2600  time=116.14  route=[0, 15, 1, 14, 11, 0]
+    [CG iter 12] Added column 201 drone=1  RC=-6.3700  time=95.90  route=[0, 11, 14, 1, 0]
+  LP obj: 380.1300  |  pool: 70
+  Branching on transition (7, 0)  phi=0.5000
+
+[Node 40] depth=5  forbidden=5  required=0  forced_cd=0  blocked_cd=0  pool=52  ub=inf  t=6.2s
+    [CG iter 0] Added column 202 drone=1  RC=-32.5700  time=111.94  route=[0, 5, 10, 13, 3, 12, 0]
+    [CG iter 1] Added column 203 drone=1  RC=-13.0157  time=166.81  route=[0, 1005, 4, 6, 12, 13, 10, 1007, 15, 0]
+    [CG iter 2] Added column 204 drone=1  RC=-24.6528  time=116.34  route=[0, 4, 12, 13, 10, 1007, 9, 8, 0]
+    [CG iter 3] Added column 205 drone=1  RC=-0.9604  time=150.33  route=[0, 4, 6, 3, 1003, 12, 8, 15, 0]
+  LP obj: 374.5480  |  pool: 56
+  Branching on transition (9, 0)  phi=0.4000
+
+[Node 44] depth=6  forbidden=6  required=0  forced_cd=0  blocked_cd=0  pool=52  ub=inf  t=6.3s
+    [CG iter 0] Added column 206 drone=1  RC=-95.3233  time=149.52  route=[0, 9, 10, 3, 1003, 6, 4, 0]
+    [CG iter 1] Added column 207 drone=1  RC=-21.4748  time=163.62  route=[0, 5, 9, 10, 13, 12, 1003, 6, 0]
+  LP obj: 375.7983  |  pool: 54
+  Branching on transition (4, 6)  phi=0.4857
+
+[Node 45] depth=6  forbidden=5  required=1  forced_cd=0  blocked_cd=0  pool=56  ub=inf  t=6.4s
+  Node 45: INFEASIBLE
+
+[Node 41] depth=5  forbidden=4  required=1  forced_cd=0  blocked_cd=0  pool=55  ub=inf  t=6.4s
+    [CG iter 0] Added column 208 drone=1  RC=-136.4219  time=95.84  route=[0, 8, 9, 13, 3, 0]
+    [CG iter 1] Added column 209 drone=1  RC=-146.3514  time=159.03  route=[0, 10, 3, 8, 9, 1007, 4, 0]
+    [CG iter 2] Added column 210 drone=1  RC=-98.4433  time=115.58  route=[0, 4, 2, 7, 0]
+    [CG iter 3] Added column 211 drone=1  RC=-38.8700  time=120.16  route=[0, 4, 3, 10, 1007, 9, 8, 0]
+    [CG iter 4] Added column 212 drone=1  RC=-31.3612  time=96.68  route=[0, 4, 3, 13, 8, 0]
+    [CG iter 5] Added column 213 drone=1  RC=-20.1126  time=155.15  route=[0, 4, 6, 3, 1003, 10, 8, 0]
+    [CG iter 6] Added column 214 drone=1  RC=-27.0486  time=80.84  route=[0, 7, 1, 4, 0]
+    [CG iter 7] Added column 215 drone=1  RC=-12.9795  time=126.63  route=[0, 2, 7, 1, 1005, 4, 0]
+  LP obj: 383.2723  |  pool: 63
+  Branching on transition (10, 8)  phi=0.5000
+
+[Node 46] depth=7  forbidden=7  required=0  forced_cd=0  blocked_cd=0  pool=47  ub=inf  t=6.6s
+    [CG iter 0] Added column 216 drone=1  RC=-15.3306  time=161.10  route=[0, 6, 3, 1003, 12, 8, 15, 1002, 5, 0]
+    [CG iter 1] Added column 217 drone=1  RC=-5.3367  time=145.74  route=[0, 6, 3, 1003, 12, 13, 8, 0]
+    [CG iter 2] Added column 218 drone=1  RC=-3.7768  time=156.56  route=[0, 6, 3, 1003, 12, 8, 9, 15, 0]
+  LP obj: 381.0472  |  pool: 50
+  Branching on transition (9, 8)  phi=0.5000
+
+[Node 47] depth=7  forbidden=6  required=1  forced_cd=0  blocked_cd=0  pool=54  ub=inf  t=6.8s
+    [CG iter 0] Added column 219 drone=1  RC=-248.1340  time=124.30  route=[0, 13, 10, 1007, 9, 1, 0]
+    [CG iter 1] Added column 220 drone=1  RC=-124.6500  time=113.69  route=[0, 13, 3, 9, 5, 0]
+    [CG iter 2] Added column 221 drone=1  RC=-124.0140  time=118.96  route=[0, 3, 13, 10, 8, 15, 0]
+    [CG iter 3] Added column 222 drone=1  RC=-31.2700  time=96.08  route=[0, 5, 9, 10, 13, 8, 0]
+    [CG iter 4] Added column 223 drone=1  RC=-71.7600  time=143.02  route=[0, 10, 3, 9, 15, 1002, 5, 0]
+    [CG iter 5] Added column 224 drone=1  RC=-36.1200  time=100.43  route=[0, 9, 10, 13, 3, 0]
+    [CG iter 6] Added column 225 drone=1  RC=-22.8567  time=132.70  route=[0, 13, 3, 1003, 6, 4, 0]
+    [CG iter 7] Added column 226 drone=1  RC=-6.7267  time=116.14  route=[0, 15, 1, 14, 11, 0]
+    [CG iter 8] Added column 227 drone=1  RC=-3.8133  time=109.81  route=[0, 15, 9, 13, 3, 8, 0]
+    [CG iter 9] Added column 228 drone=1  RC=-7.9250  time=112.64  route=[0, 15, 10, 13, 3, 12, 0]
+    [CG iter 10] Added column 229 drone=1  RC=-0.7550  time=103.95  route=[0, 15, 9, 13, 10, 8, 0]
+  LP obj: 376.6367  |  pool: 65
+  Branching on transition (12, 0)  phi=0.3333
+
+[Node 52] depth=8  forbidden=7  required=1  forced_cd=0  blocked_cd=0  pool=58  ub=inf  t=7.1s
+    [CG iter 0] Added column 230 drone=1  RC=-44.8725  time=55.55  route=[0, 9, 5, 0]
+    [CG iter 1] Added column 231 drone=1  RC=-11.3075  time=162.97  route=[0, 6, 3, 13, 10, 1007, 9, 1007, 0]
+    [CG iter 2] Added column 232 drone=1  RC=-8.2100  time=153.65  route=[0, 5, 9, 13, 6, 1006, 4, 0]
+    [CG iter 3] Added column 233 drone=1  RC=-6.1450  time=156.37  route=[0, 5, 9, 10, 3, 1003, 6, 0]
+    [CG iter 4] Added column 234 drone=1  RC=-17.5100  time=118.73  route=[0, 5, 9, 13, 3, 12, 1005, 0]
+    [CG iter 5] Added column 235 drone=1  RC=-7.2700  time=66.19  route=[0, 5, 9, 15, 0]
+    [CG iter 6] Added column 236 drone=1  RC=-4.8275  time=19.62  route=[0, 5, 0]
+    [CG iter 7] Added column 237 drone=1  RC=-10.1100  time=103.58  route=[0, 5, 9, 13, 3, 0]
+    [CG iter 8] Added column 238 drone=1  RC=-1.9750  time=95.04  route=[0, 5, 9, 10, 13, 0]
+  LP obj: 379.0575  |  pool: 67
+  Branching on transition (1, 15)  phi=0.5000
+
+[Node 53] depth=8  forbidden=6  required=2  forced_cd=0  blocked_cd=0  pool=65  ub=inf  t=7.3s
+    [CG iter 0] Added column 239 drone=1  RC=-121.8700  time=194.17  route=[0, 13, 6, 1006, 15, 8, 5, 0]
+    [CG iter 1] Added column 240 drone=1  RC=-159.6100  time=178.12  route=[0, 6, 1006, 10, 15, 1002, 5, 0]
+    [CG iter 2] Added column 241 drone=1  RC=-61.6400  time=116.21  route=[0, 15, 8, 13, 10, 5, 0]
+    [CG iter 3] Added column 242 drone=1  RC=-102.6650  time=100.04  route=[0, 15, 10, 1007, 9, 5, 0]
+    [CG iter 4] Added column 243 drone=1  RC=-72.0733  time=174.49  route=[0, 6, 1006, 13, 9, 15, 1002, 5, 0]
+    [CG iter 5] Added column 244 drone=1  RC=-60.5100  time=103.97  route=[0, 15, 9, 13, 5, 0]
+    [CG iter 6] Added column 245 drone=1  RC=-21.1967  time=159.96  route=[0, 15, 10, 13, 1003, 6, 4, 0]
+    [CG iter 7] Added column 246 drone=1  RC=-16.6467  time=83.52  route=[0, 5, 1, 7, 15, 0]
+    [CG iter 8] Added column 247 drone=1  RC=-29.4380  time=160.08  route=[0, 15, 9, 10, 13, 1003, 6, 4, 0]
+    [CG iter 9] Added column 248 drone=1  RC=-39.5207  time=174.11  route=[0, 6, 13, 10, 1007, 9, 15, 1002, 5, 0]
+    [CG iter 10] Added column 249 drone=1  RC=-19.8080  time=110.93  route=[0, 15, 9, 10, 13, 5, 0]
+    [CG iter 11] Added column 250 drone=1  RC=-13.8220  time=97.16  route=[0, 15, 9, 10, 8, 5, 0]
+    [CG iter 12] Added column 251 drone=1  RC=-3.3580  time=63.85  route=[0, 5, 1, 15, 0]
+    [CG iter 13] Added column 252 drone=1  RC=-8.4200  time=116.74  route=[0, 13, 15, 1, 5, 0]
+  LP obj: 376.8967  |  pool: 79
+  Branching on transition (5, 1)  phi=0.6667
+
+[Node 56] depth=9  forbidden=7  required=2  forced_cd=0  blocked_cd=0  pool=73  ub=inf  t=7.8s
+    [CG iter 0] Added column 253 drone=1  RC=-42.5100  time=105.20  route=[0, 9, 15, 7, 1, 5, 0]
+    [CG iter 1] Added column 254 drone=1  RC=-44.9900  time=134.68  route=[0, 10, 15, 1002, 1, 11, 0]
+    [CG iter 2] Added column 255 drone=1  RC=-23.8500  time=88.56  route=[0, 15, 1, 11, 5, 0]
+    [CG iter 3] Added column 256 drone=1  RC=-25.6100  time=87.90  route=[0, 8, 9, 15, 1, 5, 0]
+    [CG iter 4] Added column 257 drone=1  RC=-33.1633  time=199.52  route=[0, 13, 6, 1006, 2, 11, 0]
+    [CG iter 5] Added column 258 drone=1  RC=-20.7200  time=123.71  route=[0, 13, 10, 1007, 15, 1, 0]
+    [CG iter 6] Added column 259 drone=1  RC=-9.4267  time=103.19  route=[0, 13, 8, 15, 1002, 5, 0]
+    [CG iter 7] Added column 260 drone=1  RC=-11.0850  time=213.27  route=[0, 10, 6, 1006, 2, 11, 0]
+    [CG iter 8] Added column 261 drone=1  RC=-4.0000  time=182.89  route=[0, 6, 13, 10, 1007, 15, 1, 0]
+    [CG iter 9] Added column 262 drone=1  RC=-8.9200  time=114.52  route=[0, 13, 8, 15, 1, 0]
+    [CG iter 10] Added column 263 drone=1  RC=-18.6300  time=98.03  route=[0, 2, 11, 1, 0]
+    [CG iter 11] Added column 264 drone=1  RC=-5.9600  time=83.04  route=[0, 13, 10, 8, 0]
+    [CG iter 12] Added column 265 drone=1  RC=-9.3100  time=113.97  route=[0, 13, 9, 15, 1, 0]
+    [CG iter 13] Added column 266 drone=1  RC=-2.0700  time=95.96  route=[0, 11, 2, 1, 0]
+    [CG iter 14] Added column 267 drone=1  RC=-0.9700  time=95.90  route=[0, 11, 14, 1, 0]
+    [CG iter 15] Added column 268 drone=1  RC=-2.3200  time=172.23  route=[0, 6, 13, 10, 1007, 9, 8, 15, 0]
+    [CG iter 16] Added column 269 drone=1  RC=-0.1000  time=103.46  route=[0, 13, 10, 8, 15, 0]
+    [CG iter 17] Added column 270 drone=1  RC=-0.9333  time=95.45  route=[0, 13, 10, 15, 0]
+  LP obj: 377.3300  |  pool: 91
+  Branching on transition (7, 0)  phi=0.5000
+
+[Node 57] depth=9  forbidden=6  required=3  forced_cd=0  blocked_cd=0  pool=79  ub=inf  t=8.4s
+  Node 57: INFEASIBLE
+
+[Node 58] depth=10  forbidden=8  required=2  forced_cd=0  blocked_cd=0  pool=84  ub=inf  t=8.4s
+    [CG iter 0] Added column 271 drone=1  RC=-109.8350  time=124.13  route=[0, 14, 2, 1004, 11, 5, 0]
+    [CG iter 1] Added column 272 drone=1  RC=-17.2982  time=124.58  route=[0, 11, 2, 14, 7, 1005, 0]
+    [CG iter 2] Added column 273 drone=1  RC=-1.7700  time=68.74  route=[0, 13, 8, 0]
+    [CG iter 3] Added column 274 drone=1  RC=-0.2750  time=151.81  route=[0, 6, 13, 10, 1007, 9, 8, 0]
+    [CG iter 4] Added column 275 drone=1  RC=-21.5300  time=79.86  route=[0, 11, 7, 1, 0]
+    [CG iter 5] Added column 276 drone=1  RC=-21.0700  time=112.21  route=[0, 15, 7, 14, 11, 0]
+    [CG iter 6] Added column 277 drone=1  RC=-13.6600  time=98.08  route=[0, 8, 15, 7, 1, 5, 0]
+  LP obj: 381.9200  |  pool: 91
+  Branching on transition (7, 1)  phi=0.5000
+
+[Node 59] depth=10  forbidden=7  required=3  forced_cd=0  blocked_cd=0  pool=91  ub=inf  t=8.7s
+    [CG iter 0] Added column 278 drone=1  RC=-59.1917  time=100.03  route=[0, 2, 1, 5, 0]
+    [CG iter 1] Added column 279 drone=1  RC=-11.5467  time=108.05  route=[0, 4, 2, 1, 5, 0]
+    [CG iter 2] Added column 280 drone=1  RC=-10.3733  time=63.85  route=[0, 15, 1, 5, 0]
+    [CG iter 3] Added column 281 drone=1  RC=-5.8117  time=126.26  route=[0, 13, 10, 1007, 9, 15, 1, 0]
+    [CG iter 4] Added column 282 drone=1  RC=-2.3567  time=135.06  route=[0, 13, 10, 8, 15, 1002, 1, 0]
+  LP obj: 383.1067  |  pool: 96
+  Branching on transition (2, 14)  phi=0.6667
+
+[Node 54] depth=9  forbidden=8  required=1  forced_cd=0  blocked_cd=0  pool=65  ub=inf  t=8.9s
+    [CG iter 0] Added column 283 drone=1  RC=-10.4367  time=106.12  route=[0, 9, 13, 3, 12, 4, 0]
+    [CG iter 1] Added column 284 drone=1  RC=-10.3700  time=146.56  route=[0, 9, 13, 3, 1003, 12, 6, 0]
+    [CG iter 2] Added column 285 drone=1  RC=-7.7633  time=104.06  route=[0, 9, 13, 3, 12, 8, 0]
+    [CG iter 3] Added column 286 drone=1  RC=-6.8400  time=85.53  route=[0, 9, 15, 1, 5, 0]
+  LP obj: 380.0667  |  pool: 69
+  Branching on transition (15, 0)  phi=0.6667
+
+[Node 55] depth=9  forbidden=7  required=2  forced_cd=0  blocked_cd=0  pool=67  ub=inf  t=9.0s
+  Node 55: INFEASIBLE
+
+[Node 7] depth=3  forbidden=2  required=1  forced_cd=0  blocked_cd=0  pool=57  ub=inf  t=9.0s
+    [CG iter 0] Added column 287 drone=1  RC=-435.3543  time=187.13  route=[0, 5, 8, 10, 7, 1008, 14, 15, 0]
+    [CG iter 1] Added column 288 drone=1  RC=-264.5529  time=176.57  route=[0, 9, 10, 4, 5, 15, 1002, 7, 0]
+    [CG iter 2] Added column 289 drone=1  RC=-184.0700  time=109.01  route=[0, 9, 10, 8, 5, 4, 0]
+    [CG iter 3] Added column 290 drone=1  RC=-45.3712  time=113.78  route=[0, 3, 10, 15, 5, 0]
+    [CG iter 4] Added column 291 drone=1  RC=-37.2875  time=156.90  route=[0, 15, 9, 10, 3, 1003, 6, 0]
+    [CG iter 5] Added column 292 drone=1  RC=-45.8500  time=127.07  route=[0, 15, 9, 10, 3, 1003, 12, 4, 0]
+    [CG iter 6] Added column 293 drone=1  RC=-30.8550  time=103.96  route=[0, 15, 9, 10, 8, 4, 0]
+    [CG iter 7] Added column 294 drone=1  RC=-19.8300  time=107.20  route=[0, 5, 15, 9, 10, 8, 4, 0]
+    [CG iter 8] Added column 295 drone=1  RC=-39.4200  time=108.13  route=[0, 3, 13, 10, 1007, 9, 8, 0]
+    [CG iter 9] Added column 296 drone=1  RC=-50.5800  time=137.06  route=[0, 9, 3, 10, 1007, 15, 5, 0]
+    [CG iter 10] Added column 297 drone=1  RC=-37.9900  time=100.43  route=[0, 9, 10, 13, 3, 0]
+    [CG iter 11] Added column 298 drone=1  RC=-38.0200  time=111.83  route=[0, 9, 10, 15, 5, 1, 0]
+    [CG iter 12] Added column 299 drone=1  RC=-17.8300  time=119.23  route=[0, 3, 10, 1007, 9, 15, 5, 0]
+    [CG iter 13] Added column 300 drone=1  RC=-0.5700  time=99.34  route=[0, 4, 1, 5, 15, 9, 0]
+  LP obj: 380.8600  |  pool: 71
+  Branching on transition (4, 0)  phi=0.5000
+
+[Node 32] depth=8  forbidden=6  required=2  forced_cd=0  blocked_cd=0  pool=71  ub=inf  t=9.4s
+  LP obj: 379.6783  |  pool: 71
+  Branching on transition (1, 14)  phi=0.5000
+
+[Node 33] depth=8  forbidden=5  required=3  forced_cd=0  blocked_cd=0  pool=77  ub=inf  t=9.5s
+  Node 33: INFEASIBLE
+
+[Node 68] depth=9  forbidden=7  required=2  forced_cd=0  blocked_cd=0  pool=67  ub=inf  t=9.5s
+    [CG iter 0] Added column 301 drone=1  RC=-130.4500  time=161.91  route=[0, 1, 10, 9, 1007, 3, 0]
+    [CG iter 1] Added column 302 drone=1  RC=-6.0813  time=39.52  route=[0, 1, 0]
+    [CG iter 2] Added column 303 drone=1  RC=-1.9185  time=66.80  route=[0, 1, 7, 5, 0]
+    [CG iter 3] Added column 304 drone=1  RC=-3.3650  time=116.37  route=[0, 1, 7, 2, 4, 0]
+    [CG iter 4] Added column 305 drone=1  RC=-3.5100  time=116.17  route=[0, 1, 7, 14, 2, 0]
+    [CG iter 5] Added column 306 drone=1  RC=-1.6788  time=108.19  route=[0, 1, 15, 9, 10, 8, 0]
+    [CG iter 6] Added column 307 drone=1  RC=-0.6067  time=83.81  route=[0, 1, 15, 9, 8, 0]
+    [CG iter 7] Added column 308 drone=1  RC=-0.6067  time=63.00  route=[0, 1, 15, 5, 0]
+  LP obj: 388.4467  |  pool: 75
+  Branching on transition (1, 15)  phi=0.3333
+
+[Node 69] depth=9  forbidden=6  required=3  forced_cd=0  blocked_cd=0  pool=71  ub=inf  t=9.7s
+    [CG iter 0] Added column 309 drone=1  RC=-261.1967  time=141.73  route=[0, 11, 8, 10, 1007, 9, 15, 0]
+    [CG iter 1] Added column 310 drone=1  RC=-35.0944  time=119.33  route=[0, 7, 11, 15, 8, 0]
+    [CG iter 2] Added column 311 drone=1  RC=-16.7843  time=117.74  route=[0, 11, 7, 15, 9, 8, 0]
+    [CG iter 3] Added column 312 drone=1  RC=-18.5516  time=154.73  route=[0, 11, 1006, 6, 3, 12, 0]
+    [CG iter 4] Added column 313 drone=1  RC=-8.2984  time=93.69  route=[0, 11, 7, 15, 0]
+    [CG iter 5] Added column 314 drone=1  RC=-1.1338  time=124.67  route=[0, 11, 7, 2, 1004, 0]
+    [CG iter 6] Added column 315 drone=1  RC=-0.9573  time=63.11  route=[0, 11, 4, 0]
+  LP obj: 402.5800  |  pool: 78
+  Branching on transition (14, 7)  phi=0.5000
+
+[Node 64] depth=10  forbidden=9  required=1  forced_cd=0  blocked_cd=0  pool=62  ub=inf  t=9.9s
+    [CG iter 0] Added column 316 drone=1  RC=-566.5250  time=201.12  route=[0, 15, 2, 1004, 13, 3, 0]
+    [CG iter 1] Added column 317 drone=1  RC=-69.2300  time=127.11  route=[0, 15, 13, 3, 1003, 12, 5, 0]
+    [CG iter 2] Added column 318 drone=1  RC=-63.9083  time=176.70  route=[0, 15, 13, 10, 3, 1003, 6, 0]
+    [CG iter 3] Added column 319 drone=1  RC=-46.3300  time=114.34  route=[0, 15, 13, 10, 5, 0]
+    [CG iter 4] Added column 320 drone=1  RC=-62.8575  time=139.52  route=[0, 15, 11, 2, 1004, 7, 0]
+    [CG iter 5] Added column 321 drone=1  RC=-21.5862  time=100.10  route=[0, 15, 1, 7, 11, 0]
+    [CG iter 6] Added column 322 drone=1  RC=-21.7027  time=116.20  route=[0, 15, 2, 11, 0]
+    [CG iter 7] Added column 323 drone=1  RC=-13.0267  time=88.56  route=[0, 15, 1, 11, 5, 0]
+    [CG iter 8] Added column 324 drone=1  RC=-24.1660  time=150.35  route=[0, 15, 9, 13, 3, 1003, 6, 0]
+    [CG iter 9] Added column 325 drone=1  RC=-22.6767  time=104.11  route=[0, 15, 9, 13, 3, 0]
+    [CG iter 10] Added column 326 drone=1  RC=-13.8950  time=126.10  route=[0, 15, 10, 13, 3, 12, 1005, 0]
+    [CG iter 11] Added column 327 drone=1  RC=-13.4000  time=115.83  route=[0, 15, 10, 13, 9, 5, 0]
+    [CG iter 12] Added column 328 drone=1  RC=-20.8856  time=111.07  route=[0, 15, 9, 10, 13, 3, 0]
+    [CG iter 13] Added column 329 drone=1  RC=-13.0700  time=116.69  route=[0, 5, 9, 10, 13, 12, 8, 0]
+    [CG iter 14] Added column 330 drone=1  RC=-13.0700  time=118.75  route=[0, 5, 9, 10, 13, 12, 4, 0]
+    [CG iter 15] Added column 331 drone=1  RC=-4.5100  time=121.25  route=[0, 5, 9, 10, 13, 12, 1005, 0]
+  LP obj: 384.2600  |  pool: 78
+  Branching on transition (7, 0)  phi=0.6667
+
+[Node 65] depth=10  forbidden=8  required=2  forced_cd=0  blocked_cd=0  pool=69  ub=inf  t=10.4s
+    [CG iter 0] Added column 332 drone=1  RC=-29.8057  time=79.01  route=[0, 9, 13, 8, 0]
+    [CG iter 1] Added column 333 drone=1  RC=-24.8100  time=106.11  route=[0, 9, 8, 1, 11, 0]
+    [CG iter 2] Added column 334 drone=1  RC=-6.4850  time=101.97  route=[0, 9, 15, 1, 11, 0]
+    [CG iter 3] Added column 335 drone=1  RC=-4.2700  time=85.97  route=[0, 9, 10, 13, 8, 0]
+    [CG iter 4] Added column 336 drone=1  RC=-2.7167  time=139.71  route=[0, 9, 13, 3, 1003, 6, 0]
+    [CG iter 5] Added column 337 drone=1  RC=-0.7567  time=99.17  route=[0, 9, 13, 3, 8, 0]
+    [CG iter 6] Added column 338 drone=1  RC=-0.7567  time=106.13  route=[0, 9, 10, 13, 3, 8, 0]
+  LP obj: 382.3750  |  pool: 76
+  Branching on transition (7, 0)  phi=0.5000
+
+[Node 8] depth=3  forbidden=2  required=1  forced_cd=0  blocked_cd=0  pool=61  ub=inf  t=10.7s
+    [CG iter 0] Added column 339 drone=1  RC=-112.6880  time=203.04  route=[0, 12, 6, 1006, 11, 14, 1008, 15, 0]
+    [CG iter 1] Added column 340 drone=1  RC=-69.9755  time=183.21  route=[0, 12, 6, 1006, 2, 11, 4, 0]
+    [CG iter 2] Added column 341 drone=1  RC=-345.7267  time=248.40  route=[0, 10, 9, 15, 1002, 2, 1004, 6, 4, 0]
+    [CG iter 3] Added column 342 drone=1  RC=-24.2233  time=145.04  route=[0, 12, 6, 1006, 4, 15, 5, 0]
+    [CG iter 4] Added column 343 drone=1  RC=-63.4467  time=150.70  route=[0, 12, 3, 1003, 6, 1, 0]
+    [CG iter 5] Added column 344 drone=1  RC=-26.0600  time=116.38  route=[0, 12, 4, 1, 11, 0]
+    [CG iter 6] Added column 345 drone=1  RC=-20.5167  time=138.04  route=[0, 12, 6, 4, 1005, 1, 0]
+    [CG iter 7] Added column 346 drone=1  RC=-28.7961  time=215.19  route=[0, 12, 6, 1006, 2, 14, 1008, 7, 15, 0]
+    [CG iter 8] Added column 347 drone=1  RC=-18.3112  time=112.64  route=[0, 12, 3, 13, 10, 15, 0]
+    [CG iter 9] Added column 348 drone=1  RC=-10.6075  time=107.72  route=[0, 12, 3, 13, 15, 5, 0]
+    [CG iter 10] Added column 349 drone=1  RC=-12.4775  time=111.56  route=[0, 12, 13, 10, 9, 15, 5, 0]
+    [CG iter 11] Added column 350 drone=1  RC=-34.9963  time=151.33  route=[0, 6, 4, 1005, 1, 5, 15, 0]
+    [CG iter 12] Added column 351 drone=1  RC=-25.2800  time=150.31  route=[0, 6, 3, 1003, 12, 8, 15, 5, 0]
+    [CG iter 13] Added column 352 drone=1  RC=-12.5100  time=128.71  route=[0, 6, 3, 1003, 12, 4, 0]
+    [CG iter 14] Added column 353 drone=1  RC=-2.6200  time=95.96  route=[0, 11, 2, 1, 0]
+    [CG iter 15] Added column 354 drone=1  RC=-1.3917  time=156.56  route=[0, 6, 3, 1003, 12, 8, 9, 15, 0]
+  LP obj: 384.0283  |  pool: 77
+  Branching on transition (15, 5)  phi=0.5000
+
+[Node 9] depth=3  forbidden=1  required=2  forced_cd=0  blocked_cd=0  pool=66  ub=inf  t=11.2s
+  Node 9: INFEASIBLE
+
+[Node 42] depth=5  forbidden=4  required=1  forced_cd=0  blocked_cd=0  pool=62  ub=inf  t=11.2s
+    [CG iter 0] Added column 355 drone=1  RC=-1298.0017  time=184.83  route=[0, 12, 7, 14, 1008, 2, 0]
+    [CG iter 1] Added column 356 drone=1  RC=-133.2380  time=222.37  route=[0, 11, 14, 7, 1002, 9, 6, 1006, 0]
+    [CG iter 2] Added column 357 drone=1  RC=-85.5440  time=132.49  route=[0, 11, 7, 14, 2, 1004, 0]
+    [CG iter 3] Added column 358 drone=1  RC=-7.9100  time=124.58  route=[0, 11, 2, 14, 7, 1005, 0]
+    [CG iter 4] Added column 359 drone=1  RC=-5.6200  time=99.96  route=[0, 11, 1, 7, 15, 0]
+    [CG iter 5] Added column 360 drone=1  RC=-13.3000  time=107.45  route=[0, 12, 3, 13, 10, 1007, 9, 0]
+    [CG iter 6] Added column 361 drone=1  RC=-2.2200  time=82.16  route=[0, 11, 1, 5, 15, 0]
+    [CG iter 7] Added column 362 drone=1  RC=-12.4267  time=115.09  route=[0, 4, 11, 7, 14, 0]
+    [CG iter 8] Added column 363 drone=1  RC=-4.5000  time=113.30  route=[0, 4, 6, 12, 8, 0]
+    [CG iter 9] Added column 364 drone=1  RC=-8.6167  time=116.37  route=[0, 4, 2, 7, 1, 0]
+    [CG iter 10] Added column 365 drone=1  RC=-0.7500  time=90.49  route=[0, 4, 11, 7, 5, 0]
+  LP obj: 379.4267  |  pool: 73
+  Branching on transition (11, 1)  phi=0.5000
+
+[Node 80] depth=6  forbidden=5  required=1  forced_cd=0  blocked_cd=0  pool=64  ub=inf  t=11.5s
+    [CG iter 0] Added column 366 drone=1  RC=-18.9900  time=137.33  route=[0, 6, 12, 1003, 3, 13, 8, 0]
+    [CG iter 1] Added column 367 drone=1  RC=-42.8846  time=95.96  route=[0, 11, 2, 1, 0]
+    [CG iter 2] Added column 368 drone=1  RC=-9.2900  time=146.56  route=[0, 6, 12, 1003, 3, 13, 9, 0]
+    [CG iter 3] Added column 369 drone=1  RC=-8.3133  time=163.96  route=[0, 6, 12, 1003, 3, 10, 13, 0]
+    [CG iter 4] Added column 370 drone=1  RC=-10.3050  time=184.14  route=[0, 6, 12, 10, 1007, 9, 15, 1, 0]
+    [CG iter 5] Added column 371 drone=1  RC=-5.1250  time=151.47  route=[0, 6, 12, 1003, 3, 13, 10, 0]
+  LP obj: 385.0400  |  pool: 70
+  Branching on transition (13, 10)  phi=0.5000
+
+[Node 81] depth=6  forbidden=4  required=2  forced_cd=0  blocked_cd=0  pool=73  ub=inf  t=11.7s
+  Node 81: INFEASIBLE
+
+[Node 43] depth=5  forbidden=3  required=2  forced_cd=0  blocked_cd=0  pool=70  ub=inf  t=11.7s
+    [CG iter 0] Added column 372 drone=1  RC=-138.4600  time=212.17  route=[0, 2, 14, 1, 1005, 6, 12, 0]
+    [CG iter 1] Added column 373 drone=1  RC=-30.9228  time=151.47  route=[0, 6, 12, 1003, 3, 13, 10, 0]
+    [CG iter 2] Added column 374 drone=1  RC=-10.8700  time=113.69  route=[0, 2, 14, 1, 0]
+    [CG iter 3] Added column 375 drone=1  RC=-23.6267  time=142.29  route=[0, 1004, 2, 1, 15, 9, 8, 0]
+    [CG iter 4] Added column 376 drone=1  RC=-15.0500  time=194.46  route=[0, 2, 1, 1005, 4, 6, 12, 0]
+    [CG iter 5] Added column 377 drone=1  RC=-1.5767  time=174.13  route=[0, 6, 12, 8, 9, 1007, 10, 13, 0]
+    [CG iter 6] Added column 378 drone=1  RC=-1.5229  time=164.80  route=[0, 6, 12, 1003, 3, 8, 1, 0]
+  LP obj: 383.1929  |  pool: 77
+  Branching on transition (10, 1007)  phi=0.5714
+
+[Node 66] depth=4  forbidden=3  required=1  forced_cd=0  blocked_cd=0  pool=61  ub=inf  t=12.0s
+    [CG iter 0] Added column 379 drone=1  RC=-152.2248  time=174.27  route=[0, 4, 6, 8, 9, 1007, 10, 5, 0]
+    [CG iter 1] Added column 380 drone=1  RC=-142.1743  time=107.40  route=[0, 4, 8, 9, 10, 5, 0]
+    [CG iter 2] Added column 381 drone=1  RC=-38.3450  time=120.37  route=[0, 4, 12, 3, 10, 1007, 9, 8, 0]
+    [CG iter 3] Added column 382 drone=1  RC=-11.7950  time=127.95  route=[0, 14, 2, 11, 4, 1005, 0]
+    [CG iter 4] Added column 383 drone=1  RC=-8.8125  time=154.85  route=[0, 4, 6, 1003, 3, 10, 1007, 9, 0]
+    [CG iter 5] Added column 384 drone=1  RC=-21.6225  time=108.56  route=[0, 4, 5, 15, 9, 10, 8, 0]
+    [CG iter 6] Added column 385 drone=1  RC=-1.5960  time=59.64  route=[0, 4, 1, 5, 0]
+  LP obj: 381.2000  |  pool: 68
+  Branching on transition (5, 1)  phi=0.5000
+
+[Node 67] depth=4  forbidden=2  required=2  forced_cd=0  blocked_cd=0  pool=71  ub=inf  t=12.2s
+    [CG iter 0] Added column 386 drone=1  RC=-67.7793  time=158.41  route=[0, 9, 3, 1003, 1, 7, 0]
+    [CG iter 1] Added column 387 drone=1  RC=-29.5111  time=139.92  route=[0, 9, 15, 1, 2, 1004, 0]
+    [CG iter 2] Added column 388 drone=1  RC=-32.2970  time=135.60  route=[0, 9, 15, 1, 14, 1008, 7, 0]
+    [CG iter 3] Added column 389 drone=1  RC=-26.5490  time=101.11  route=[0, 9, 15, 7, 1, 0]
+    [CG iter 4] Added column 390 drone=1  RC=-9.1333  time=59.32  route=[0, 9, 15, 5, 0]
+    [CG iter 5] Added column 391 drone=1  RC=-17.0400  time=116.17  route=[0, 2, 14, 7, 1, 0]
+    [CG iter 6] Added column 392 drone=1  RC=-6.7600  time=100.02  route=[0, 9, 10, 3, 0]
+    [CG iter 7] Added column 393 drone=1  RC=-7.1650  time=149.52  route=[0, 9, 10, 3, 1003, 6, 4, 0]
+    [CG iter 8] Added column 394 drone=1  RC=-5.3200  time=101.97  route=[0, 9, 15, 1, 11, 0]
+    [CG iter 9] Added column 395 drone=1  RC=-6.5750  time=45.44  route=[0, 9, 0]
+  LP obj: 389.0900  |  pool: 81
+  Branching on transition (13, 8)  phi=0.5000
+
+[Node 50] depth=8  forbidden=8  required=0  forced_cd=0  blocked_cd=0  pool=47  ub=inf  t=12.6s
+    [CG iter 0] Added column 396 drone=1  RC=-184.6618  time=131.86  route=[0, 15, 8, 9, 10, 5, 1005, 4, 0]
+    [CG iter 1] Added column 397 drone=1  RC=-18.8129  time=116.92  route=[0, 4, 8, 10, 13, 12, 0]
+    [CG iter 2] Added column 398 drone=1  RC=-2.3759  time=100.90  route=[0, 4, 5, 1, 15, 8, 0]
+    [CG iter 3] Added column 399 drone=1  RC=-27.9557  time=111.01  route=[0, 8, 9, 10, 13, 12, 4, 0]
+    [CG iter 4] Added column 400 drone=1  RC=-10.1000  time=98.08  route=[0, 5, 1, 7, 15, 8, 0]
+    [CG iter 5] Added column 401 drone=1  RC=-2.4312  time=19.62  route=[0, 5, 0]
+    [CG iter 6] Added column 402 drone=1  RC=-1.6600  time=78.41  route=[0, 5, 1, 15, 8, 0]
+  LP obj: 379.0925  |  pool: 54
+  Branching on transition (1, 4)  phi=0.5000
+
+[Node 90] depth=9  forbidden=9  required=0  forced_cd=0  blocked_cd=0  pool=53  ub=inf  t=12.8s
+    [CG iter 0] Added column 403 drone=1  RC=-3.9533  time=145.58  route=[0, 6, 3, 12, 4, 1005, 5, 0]
+    [CG iter 1] Added column 404 drone=1  RC=-1.2400  time=42.11  route=[0, 4, 5, 0]
+    [CG iter 2] Added column 405 drone=1  RC=-1.1250  time=63.85  route=[0, 5, 1, 15, 0]
+  LP obj: 381.6500  |  pool: 56
+  Branching on transition (7, 0)  phi=0.5000
+
+[Node 91] depth=9  forbidden=8  required=1  forced_cd=0  blocked_cd=0  pool=54  ub=inf  t=12.9s
+  Node 91: INFEASIBLE
+
+[Node 51] depth=8  forbidden=7  required=1  forced_cd=0  blocked_cd=0  pool=50  ub=inf  t=12.9s
+    [CG iter 0] Added column 406 drone=1  RC=-118.0589  time=229.43  route=[0, 6, 3, 12, 1005, 14, 2, 0]
+    [CG iter 1] Added column 407 drone=1  RC=-61.8900  time=126.92  route=[0, 6, 1003, 3, 4, 0]
+    [CG iter 2] Added column 408 drone=1  RC=-91.5531  time=199.91  route=[0, 6, 12, 1003, 3, 7, 15, 0]
+    [CG iter 3] Added column 409 drone=1  RC=-48.4027  time=113.99  route=[0, 6, 3, 12, 0]
+    [CG iter 4] Added column 410 drone=1  RC=-11.3600  time=115.56  route=[0, 3, 6, 4, 0]
+    [CG iter 5] Added column 411 drone=1  RC=-4.2467  time=145.58  route=[0, 6, 3, 12, 4, 1005, 5, 0]
+    [CG iter 6] Added column 412 drone=1  RC=-3.7450  time=128.71  route=[0, 6, 3, 1003, 12, 4, 0]
+  LP obj: 381.2750  |  pool: 57
+  Branching on transition (1007, 15)  phi=0.5000
+
+[Node 86] depth=5  forbidden=4  required=1  forced_cd=0  blocked_cd=0  pool=66  ub=inf  t=13.1s
+    [CG iter 0] Added column 413 drone=1  RC=-35.4312  time=112.86  route=[0, 9, 8, 1, 7, 5, 0]
+    [CG iter 1] Added column 414 drone=1  RC=-16.2888  time=115.59  route=[0, 5, 15, 9, 10, 3, 12, 0]
+    [CG iter 2] Added column 415 drone=1  RC=-14.9853  time=86.07  route=[0, 5, 15, 9, 10, 8, 0]
+    [CG iter 3] Added column 416 drone=1  RC=-1.0743  time=87.04  route=[0, 15, 1, 7, 5, 0]
+  LP obj: 383.3714  |  pool: 70
+  Branching on transition (1, 5)  phi=0.4286
+
+[Node 87] depth=5  forbidden=3  required=2  forced_cd=0  blocked_cd=0  pool=68  ub=inf  t=13.3s
+  Node 87: INFEASIBLE
+
+[Node 94] depth=9  forbidden=8  required=1  forced_cd=0  blocked_cd=0  pool=56  ub=inf  t=13.3s
+    [CG iter 0] Added column 417 drone=1  RC=-177.4963  time=245.84  route=[0, 15, 13, 6, 1006, 2, 14, 1008, 0]
+    [CG iter 1] Added column 418 drone=1  RC=-91.4387  time=191.34  route=[0, 13, 6, 1003, 3, 10, 15, 0]
+    [CG iter 2] Added column 419 drone=1  RC=-19.2243  time=158.79  route=[0, 6, 13, 3, 1003, 12, 4, 0]
+    [CG iter 3] Added column 420 drone=1  RC=-17.6900  time=173.65  route=[0, 6, 3, 13, 10, 1007, 1002, 15, 0]
+    [CG iter 4] Added column 421 drone=1  RC=-8.3250  time=149.65  route=[0, 6, 3, 13, 10, 1007, 0]
+    [CG iter 5] Added column 422 drone=1  RC=-1.0400  time=63.85  route=[0, 15, 1, 5, 0]
+  LP obj: 388.6250  |  pool: 62
+  Branching on transition (1, 15)  phi=0.5000
+
+[Node 95] depth=9  forbidden=7  required=2  forced_cd=0  blocked_cd=0  pool=57  ub=inf  t=13.5s
+  Node 95: INFEASIBLE
+
+[Node 92] depth=10  forbidden=10  required=0  forced_cd=0  blocked_cd=0  pool=49  ub=inf  t=13.5s
+    [CG iter 0] Added column 423 drone=1  RC=-13.6100  time=107.95  route=[0, 5, 11, 2, 4, 0]
+    [CG iter 1] Added column 424 drone=1  RC=-4.0900  time=113.93  route=[0, 5, 11, 7, 14, 0]
+    [CG iter 2] Added column 425 drone=1  RC=-3.1000  time=95.49  route=[0, 5, 1, 7, 14, 0]
+    [CG iter 3] Added column 426 drone=1  RC=-11.4400  time=90.49  route=[0, 4, 11, 7, 5, 0]
+    [CG iter 4] Added column 427 drone=1  RC=-4.7100  time=126.68  route=[0, 5, 11, 2, 14, 1008, 0]
+    [CG iter 5] Added column 428 drone=1  RC=-6.9100  time=118.41  route=[0, 5, 8, 9, 10, 3, 12, 0]
+  LP obj: 386.9950  |  pool: 55
+  Branching on transition (13, 10)  phi=0.5000
+
+[Node 93] depth=10  forbidden=9  required=1  forced_cd=0  blocked_cd=0  pool=56  ub=inf  t=13.7s
+    [CG iter 0] Added column 429 drone=1  RC=-57.4200  time=98.03  route=[0, 2, 11, 1, 0]
+    [CG iter 1] Added column 430 drone=1  RC=-6.1057  time=108.05  route=[0, 5, 1, 2, 4, 0]
+    [CG iter 2] Added column 431 drone=1  RC=-6.2467  time=59.64  route=[0, 4, 1, 5, 0]
+    [CG iter 3] Added column 432 drone=1  RC=-2.3150  time=43.61  route=[0, 5, 1, 0]
+  LP obj: 379.7650  |  pool: 60
+  Branching on transition (13, 10)  phi=0.5000
+
+[Node 102] depth=11  forbidden=10  required=1  forced_cd=0  blocked_cd=0  pool=58  ub=inf  t=13.8s
+    [CG iter 0] Added column 433 drone=1  RC=-103.7000  time=157.19  route=[0, 15, 10, 13, 3, 1003, 6, 0]
+  LP obj: 379.4050  |  pool: 59
+  Branching on transition (0, 6)  phi=0.5000
+
+[Node 104] depth=12  forbidden=11  required=1  forced_cd=0  blocked_cd=0  pool=49  ub=inf  t=13.8s
+    [CG iter 0] Added column 434 drone=1  RC=-168.8875  time=190.62  route=[0, 8, 3, 6, 1006, 2, 0]
+    [CG iter 1] Added column 435 drone=1  RC=-35.0497  time=160.33  route=[0, 8, 6, 3, 1003, 12, 13, 0]
+    [CG iter 2] Added column 436 drone=1  RC=-3.9200  time=155.88  route=[0, 4, 3, 6, 12, 1003, 8, 0]
+    [CG iter 3] Added column 437 drone=1  RC=-8.9133  time=195.70  route=[0, 4, 1, 2, 1004, 6, 12, 0]
+  LP obj: 388.8095  |  pool: 53
+  Branching on transition (13, 3)  phi=0.5000
+
+[Node 105] depth=12  forbidden=10  required=2  forced_cd=0  blocked_cd=0  pool=59  ub=inf  t=14.0s
+  Node 105: INFEASIBLE
+
+[Node 103] depth=11  forbidden=9  required=2  forced_cd=0  blocked_cd=0  pool=60  ub=inf  t=14.0s
+  Node 103: INFEASIBLE
+
+[Node 60] depth=11  forbidden=9  required=2  forced_cd=0  blocked_cd=0  pool=86  ub=inf  t=14.0s
+    [CG iter 0] Added column 438 drone=1  RC=-168.6625  time=94.70  route=[0, 7, 14, 1, 5, 0]
+    [CG iter 1] Added column 439 drone=1  RC=-49.0429  time=127.17  route=[0, 2, 7, 1008, 1, 5, 0]
+    [CG iter 2] Added column 440 drone=1  RC=-13.0486  time=87.04  route=[0, 15, 1, 7, 5, 0]
+    [CG iter 3] Added column 441 drone=1  RC=-8.4214  time=110.94  route=[0, 15, 9, 10, 13, 8, 5, 0]
+    [CG iter 4] Added column 442 drone=1  RC=-15.8800  time=99.96  route=[0, 11, 1, 7, 15, 0]
+  LP obj: 382.3150  |  pool: 91
+  Branching on transition (9, 13)  phi=0.5000
+
+[Node 61] depth=11  forbidden=8  required=3  forced_cd=0  blocked_cd=0  pool=91  ub=inf  t=14.2s
+    [CG iter 0] Added column 443 drone=1  RC=-80.1214  time=104.17  route=[0, 14, 11, 5, 0]
+    [CG iter 1] Added column 444 drone=1  RC=-5.2200  time=98.95  route=[0, 11, 14, 5, 0]
+    [CG iter 2] Added column 445 drone=1  RC=-9.2271  time=108.38  route=[0, 4, 11, 14, 5, 0]
+    [CG iter 3] Added column 446 drone=1  RC=-5.4771  time=115.97  route=[0, 8, 13, 10, 1007, 9, 15, 1002, 5, 0]
+  LP obj: 387.2900  |  pool: 95
+  Branching on transition (2, 14)  phi=0.5000
+
+[Node 108] depth=12  forbidden=10  required=2  forced_cd=0  blocked_cd=0  pool=87  ub=inf  t=14.3s
+    [CG iter 0] Added column 447 drone=1  RC=-22.8500  time=101.94  route=[0, 8, 13, 10, 1007, 9, 15, 0]
+    [CG iter 1] Added column 448 drone=1  RC=-3.2700  time=126.26  route=[0, 13, 10, 1007, 9, 15, 1, 0]
+    [CG iter 2] Added column 449 drone=1  RC=-9.9000  time=96.89  route=[0, 8, 13, 3, 12, 4, 0]
+    [CG iter 3] Added column 450 drone=1  RC=-16.9000  time=101.60  route=[0, 8, 15, 1, 7, 5, 0]
+  LP obj: 381.3100  |  pool: 91
+  Branching on transition (1, 0)  phi=0.5000
+
+[Node 112] depth=13  forbidden=11  required=2  forced_cd=0  blocked_cd=0  pool=80  ub=inf  t=14.5s
+    [CG iter 0] Added column 451 drone=1  RC=-463.1300  time=171.61  route=[0, 13, 9, 1, 1004, 2, 0]
+    [CG iter 1] Added column 452 drone=1  RC=-17.8300  time=106.42  route=[0, 2, 11, 1, 1005, 0]
+    [CG iter 2] Added column 453 drone=1  RC=-7.7000  time=122.36  route=[0, 13, 9, 15, 1, 1005, 0]
+  LP obj: 386.5400  |  pool: 83
+  Branching on transition (2, 14)  phi=0.5000
+
+[Node 113] depth=13  forbidden=10  required=3  forced_cd=0  blocked_cd=0  pool=91  ub=inf  t=14.6s
+  Node 113: INFEASIBLE
+
+[Node 109] depth=12  forbidden=9  required=3  forced_cd=0  blocked_cd=0  pool=91  ub=inf  t=14.6s
+    [CG iter 0] Added column 454 drone=1  RC=-100.1700  time=118.00  route=[0, 10, 3, 8, 5, 0]
+    [CG iter 1] Added column 455 drone=1  RC=-89.9200  time=84.47  route=[0, 10, 8, 5, 0]
+    [CG iter 2] Added column 456 drone=1  RC=-38.9900  time=166.03  route=[0, 6, 13, 10, 1007, 8, 5, 0]
+    [CG iter 3] Added column 457 drone=1  RC=-43.7650  time=173.59  route=[0, 6, 12, 9, 1007, 10, 8, 5, 0]
+    [CG iter 4] Added column 458 drone=1  RC=-25.4100  time=173.23  route=[0, 6, 1006, 2, 11, 5, 0]
+    [CG iter 5] Added column 459 drone=1  RC=-81.0750  time=87.47  route=[0, 10, 1007, 9, 5, 0]
+    [CG iter 6] Added column 460 drone=1  RC=-76.8550  time=81.85  route=[0, 10, 5, 0]
+    [CG iter 7] Added column 461 drone=1  RC=-7.8600  time=19.62  route=[0, 5, 0]
+    [CG iter 8] Added column 462 drone=1  RC=-13.2850  time=182.50  route=[0, 10, 6, 1006, 4, 1, 5, 0]
+    [CG iter 9] Added column 463 drone=1  RC=-17.1600  time=187.74  route=[0, 10, 6, 1006, 11, 1, 0]
+    [CG iter 10] Added column 464 drone=1  RC=-19.8650  time=159.18  route=[0, 5, 9, 10, 6, 1006, 4, 0]
+    [CG iter 11] Added column 465 drone=1  RC=-8.7650  time=165.34  route=[0, 10, 13, 1003, 6, 4, 5, 0]
+    [CG iter 12] Added column 466 drone=1  RC=-10.0850  time=68.32  route=[0, 5, 11, 1, 0]
+    [CG iter 13] Added column 467 drone=1  RC=-3.2000  time=156.96  route=[0, 5, 10, 6, 1006, 0]
+    [CG iter 14] Added column 468 drone=1  RC=-2.4600  time=82.01  route=[0, 5, 10, 8, 0]
+    [CG iter 15] Added column 469 drone=1  RC=-0.9300  time=159.02  route=[0, 5, 10, 12, 6, 1006, 4, 0]
+    [CG iter 16] Added column 470 drone=1  RC=-1.7800  time=155.18  route=[0, 5, 10, 1003, 6, 0]
+    [CG iter 17] Added column 471 drone=1  RC=-6.0800  time=159.26  route=[0, 5, 10, 13, 1003, 6, 4, 0]
+    [CG iter 18] Added column 472 drone=1  RC=-0.8300  time=158.44  route=[0, 5, 10, 1003, 6, 4, 0]
+  LP obj: 388.6300  |  pool: 110
+  Branching on transition (1, 0)  phi=0.5000
+
+[Node 76] depth=11  forbidden=9  required=2  forced_cd=0  blocked_cd=0  pool=68  ub=inf  t=15.3s
+    [CG iter 0] Added column 473 drone=1  RC=-68.2450  time=116.76  route=[0, 11, 2, 14, 5, 0]
+    [CG iter 1] Added column 474 drone=1  RC=-26.2020  time=139.09  route=[0, 11, 14, 1008, 7, 9, 8, 0]
+    [CG iter 2] Added column 475 drone=1  RC=-29.7380  time=109.57  route=[0, 11, 2, 7, 5, 0]
+    [CG iter 3] Added column 476 drone=1  RC=-11.0740  time=124.58  route=[0, 11, 2, 14, 7, 1005, 0]
+    [CG iter 4] Added column 477 drone=1  RC=-3.0100  time=105.91  route=[0, 9, 13, 3, 4, 0]
+  LP obj: 386.9650  |  pool: 73
+  Branching on transition (7, 1)  phi=0.5000
+
+[Node 77] depth=11  forbidden=8  required=3  forced_cd=0  blocked_cd=0  pool=76  ub=inf  t=15.5s
+    [CG iter 0] Added column 478 drone=1  RC=-465.6467  time=184.77  route=[0, 2, 1, 5, 1002, 12, 8, 0]
+    [CG iter 1] Added column 479 drone=1  RC=-138.1640  time=100.03  route=[0, 2, 1, 5, 0]
+    [CG iter 2] Added column 480 drone=1  RC=-9.9417  time=114.11  route=[0, 9, 10, 13, 12, 3, 0]
+    [CG iter 3] Added column 481 drone=1  RC=-5.2183  time=83.57  route=[0, 9, 1, 5, 0]
+    [CG iter 4] Added column 482 drone=1  RC=-7.3517  time=116.78  route=[0, 9, 13, 8, 1, 0]
+    [CG iter 5] Added column 483 drone=1  RC=-1.3883  time=95.94  route=[0, 2, 1, 0]
+  LP obj: 392.7317  |  pool: 82
+  Branching on transition (6, 12)  phi=0.5000
+
+[Node 62] depth=11  forbidden=8  required=3  forced_cd=0  blocked_cd=0  pool=93  ub=inf  t=15.7s
+    [CG iter 0] Added column 484 drone=1  RC=-211.6600  time=220.15  route=[0, 8, 2, 1004, 14, 1008, 9, 10, 0]
+    [CG iter 1] Added column 485 drone=1  RC=-179.9660  time=162.38  route=[0, 2, 1004, 8, 13, 0]
+    [CG iter 2] Added column 486 drone=1  RC=-49.7800  time=164.28  route=[0, 2, 1004, 9, 10, 8, 0]
+    [CG iter 3] Added column 487 drone=1  RC=-68.0820  time=113.69  route=[0, 14, 2, 0]
+    [CG iter 4] Added column 488 drone=1  RC=-19.4000  time=91.66  route=[0, 2, 11, 0]
+    [CG iter 5] Added column 489 drone=1  RC=-44.9650  time=138.03  route=[0, 8, 13, 3, 12, 6, 1006, 0]
+    [CG iter 6] Added column 490 drone=1  RC=-49.9000  time=208.27  route=[0, 8, 13, 6, 1006, 2, 5, 0]
+    [CG iter 7] Added column 491 drone=1  RC=-14.5100  time=175.13  route=[0, 2, 1004, 8, 13, 12, 0]
+    [CG iter 8] Added column 492 drone=1  RC=-13.7700  time=241.70  route=[0, 2, 1004, 6, 3, 1003, 9, 10, 0]
+    [CG iter 9] Added column 493 drone=1  RC=-53.9900  time=151.56  route=[0, 6, 1003, 3, 9, 8, 5, 0]
+    [CG iter 10] Added column 494 drone=1  RC=-15.9078  time=194.27  route=[0, 2, 1004, 14, 7, 9, 1007, 10, 0]
+    [CG iter 11] Added column 495 drone=1  RC=-21.2570  time=151.53  route=[0, 2, 1004, 14, 7, 5, 8, 0]
+    [CG iter 12] Added column 496 drone=1  RC=-29.0729  time=151.78  route=[0, 6, 3, 10, 1007, 9, 8, 0]
+    [CG iter 13] Added column 497 drone=1  RC=-13.9233  time=222.88  route=[0, 1004, 2, 6, 12, 1003, 10, 8, 0]
+    [CG iter 14] Added column 498 drone=1  RC=-5.9533  time=128.28  route=[0, 2, 1004, 14, 7, 5, 0]
+    [CG iter 15] Added column 499 drone=1  RC=-24.3300  time=139.73  route=[0, 8, 9, 5, 2, 1004, 0]
+    [CG iter 16] Added column 500 drone=1  RC=-46.7491  time=213.43  route=[0, 8, 10, 6, 1006, 2, 11, 0]
+    [CG iter 17] Added column 501 drone=1  RC=-3.7800  time=99.93  route=[0, 2, 11, 5, 0]
+    [CG iter 18] Added column 502 drone=1  RC=-33.5850  time=217.80  route=[0, 8, 9, 10, 12, 6, 1006, 2, 0]
+    [CG iter 19] Added column 503 drone=1  RC=-18.0300  time=74.40  route=[0, 8, 9, 10, 0]
+    [CG iter 20] Added column 504 drone=1  RC=-7.8000  time=214.84  route=[0, 8, 10, 13, 6, 1006, 2, 0]
+  LP obj: 415.8400  |  pool: 114
+  Node 62: INTEGER  obj=415.8400
+  *** New incumbent: 415.8400 ***
+
+[Node 63] depth=11  forbidden=7  required=4  forced_cd=0  blocked_cd=0  pool=96  ub=415.8400  t=16.5s
+    [CG iter 0] Added column 505 drone=1  RC=-22.8125  time=59.64  route=[0, 4, 1, 5, 0]
+    [CG iter 1] Added column 506 drone=1  RC=-5.0750  time=183.48  route=[0, 6, 13, 10, 1007, 9, 1, 0]
+    [CG iter 2] Added column 507 drone=1  RC=-10.5825  time=110.60  route=[0, 13, 8, 1, 5, 0]
+    [CG iter 3] Added column 508 drone=1  RC=-15.3850  time=125.34  route=[0, 8, 13, 10, 1007, 9, 1, 0]
+  LP obj: 383.6733  |  pool: 100
+  Branching on transition (13, 10)  phi=0.6667
+
+[Node 22] depth=6  forbidden=4  required=2  forced_cd=0  blocked_cd=0  pool=67  ub=415.8400  t=16.7s
+    [CG iter 0] Added column 509 drone=1  RC=-16.1617  time=99.58  route=[0, 11, 14, 7, 5, 0]
+    [CG iter 1] Added column 510 drone=1  RC=-27.3012  time=117.55  route=[0, 11, 1004, 2, 14, 7, 0]
+  LP obj: 384.3443  |  pool: 69
+  Branching on transition (12, 0)  phi=0.5714
+
+[Node 23] depth=6  forbidden=3  required=3  forced_cd=0  blocked_cd=0  pool=72  ub=415.8400  t=16.8s
+  Node 23: INFEASIBLE
+
+[Node 84] depth=6  forbidden=4  required=2  forced_cd=0  blocked_cd=0  pool=69  ub=415.8400  t=16.8s
+    [CG iter 0] Added column 511 drone=1  RC=-113.4300  time=148.81  route=[0, 6, 3, 13, 1007, 9, 8, 0]
+    [CG iter 1] Added column 512 drone=1  RC=-10.0963  time=170.54  route=[0, 6, 3, 1003, 12, 9, 10, 8, 0]
+    [CG iter 2] Added column 513 drone=1  RC=-18.3314  time=146.67  route=[0, 9, 10, 13, 3, 1003, 6, 0]
+    [CG iter 3] Added column 514 drone=1  RC=-0.5307  time=113.30  route=[0, 4, 6, 12, 8, 0]
+  LP obj: 383.1877  |  pool: 73
+  Branching on transition (6, 12)  phi=0.5385
+
+[Node 126] depth=7  forbidden=5  required=2  forced_cd=0  blocked_cd=0  pool=59  ub=415.8400  t=16.9s
+    [CG iter 0] Added column 515 drone=1  RC=-44.2000  time=178.36  route=[0, 6, 1006, 12, 13, 8, 1, 0]
+    [CG iter 1] Added column 516 drone=1  RC=-39.1650  time=178.06  route=[0, 12, 6, 1006, 2, 1, 0]
+    [CG iter 2] Added column 517 drone=1  RC=-13.3393  time=153.44  route=[0, 12, 6, 1003, 3, 13, 10, 0]
+    [CG iter 3] Added column 518 drone=1  RC=-7.8109  time=174.16  route=[0, 6, 1006, 12, 13, 10, 8, 9, 0]
+    [CG iter 4] Added column 519 drone=1  RC=-7.6320  time=100.23  route=[0, 8, 10, 13, 3, 12, 0]
+    [CG iter 5] Added column 520 drone=1  RC=-8.5173  time=145.03  route=[0, 6, 1006, 12, 3, 13, 8, 0]
+  LP obj: 382.4214  |  pool: 65
+  Branching on transition (10, 13)  phi=0.4286
+
+[Node 128] depth=8  forbidden=6  required=2  forced_cd=0  blocked_cd=0  pool=62  ub=415.8400  t=17.1s
+    [CG iter 0] Added column 521 drone=1  RC=-29.1700  time=155.74  route=[0, 9, 10, 3, 12, 6, 1006, 4, 0]
+    [CG iter 1] Added column 522 drone=1  RC=-3.1350  time=164.42  route=[0, 6, 3, 1003, 12, 8, 1, 0]
+  LP obj: 384.5980  |  pool: 64
+  Branching on transition (0, 6)  phi=0.5000
+
+[Node 129] depth=8  forbidden=5  required=3  forced_cd=0  blocked_cd=0  pool=65  ub=415.8400  t=17.2s
+  Node 129: INFEASIBLE
+
+[Node 127] depth=7  forbidden=4  required=3  forced_cd=0  blocked_cd=0  pool=73  ub=415.8400  t=17.2s
+    [CG iter 0] Added column 523 drone=1  RC=-154.1300  time=88.62  route=[0, 9, 3, 0]
+    [CG iter 1] Added column 524 drone=1  RC=-35.3433  time=150.37  route=[0, 9, 1, 7, 2, 1004, 0]
+    [CG iter 2] Added column 525 drone=1  RC=-19.3133  time=100.43  route=[0, 9, 10, 13, 3, 0]
+    [CG iter 3] Added column 526 drone=1  RC=-30.4660  time=101.97  route=[0, 9, 15, 1, 11, 0]
+    [CG iter 4] Added column 527 drone=1  RC=-19.7990  time=101.71  route=[0, 9, 10, 3, 12, 0]
+    [CG iter 5] Added column 528 drone=1  RC=-17.8940  time=119.82  route=[0, 9, 1, 7, 11, 0]
+    [CG iter 6] Added column 529 drone=1  RC=-21.0360  time=100.07  route=[0, 9, 5, 1, 11, 0]
+    [CG iter 7] Added column 530 drone=1  RC=-17.0060  time=100.01  route=[0, 9, 1, 11, 0]
+    [CG iter 8] Added column 531 drone=1  RC=-13.0900  time=100.02  route=[0, 9, 10, 3, 0]
+    [CG iter 9] Added column 532 drone=1  RC=-3.8860  time=47.81  route=[0, 9, 8, 0]
+    [CG iter 10] Added column 533 drone=1  RC=-3.1267  time=90.31  route=[0, 9, 3, 12, 0]
+    [CG iter 11] Added column 534 drone=1  RC=-1.1100  time=105.72  route=[0, 9, 10, 3, 8, 0]
+    [CG iter 12] Added column 535 drone=1  RC=-1.1100  time=56.08  route=[0, 9, 15, 0]
+    [CG iter 13] Added column 536 drone=1  RC=-17.0400  time=107.14  route=[0, 7, 1, 9, 8, 0]
+    [CG iter 14] Added column 537 drone=1  RC=-1.1100  time=93.21  route=[0, 9, 8, 3, 0]
+    [CG iter 15] Added column 538 drone=1  RC=-1.6800  time=100.87  route=[0, 9, 7, 1, 0]
+  LP obj: 392.3400  |  pool: 89
+  Node 127: INTEGER  obj=392.3400
+  *** New incumbent: 392.3400 ***
+
+[Node 85] depth=6  forbidden=3  required=3  forced_cd=0  blocked_cd=0  pool=77  ub=392.3400  t=17.8s
+  Node 85: INFEASIBLE
+
+[Node 48] depth=6  forbidden=5  required=1  forced_cd=0  blocked_cd=0  pool=60  ub=392.3400  t=17.8s
+  Node 48: INFEASIBLE
+
+[Node 49] depth=6  forbidden=4  required=2  forced_cd=0  blocked_cd=0  pool=63  ub=392.3400  t=17.8s
+  Node 49: INFEASIBLE
+
+[Node 96] depth=6  forbidden=5  required=1  forced_cd=0  blocked_cd=0  pool=64  ub=392.3400  t=17.8s
+    [CG iter 0] Added column 539 drone=1  RC=-177.1000  time=119.42  route=[0, 2, 1, 15, 5, 0]
+    [CG iter 1] Added column 540 drone=1  RC=-55.3615  time=155.71  route=[0, 9, 1, 14, 2, 1004, 0]
+    [CG iter 2] Added column 541 drone=1  RC=-22.9546  time=124.22  route=[0, 5, 14, 2, 1004, 1, 0]
+    [CG iter 3] Added column 542 drone=1  RC=-23.6300  time=101.97  route=[0, 9, 15, 1, 11, 0]
+    [CG iter 4] Added column 543 drone=1  RC=-14.8531  time=98.03  route=[0, 2, 11, 1, 0]
+    [CG iter 5] Added column 544 drone=1  RC=-8.8200  time=106.50  route=[0, 9, 15, 5, 7, 1, 0]
+    [CG iter 6] Added column 545 drone=1  RC=-5.3300  time=113.90  route=[0, 5, 15, 9, 10, 3, 0]
+    [CG iter 7] Added column 546 drone=1  RC=-1.0577  time=79.03  route=[0, 4, 1, 15, 5, 0]
+  LP obj: 384.3508  |  pool: 72
+  Branching on transition (13, 10)  phi=0.4615
+
+[Node 97] depth=6  forbidden=4  required=2  forced_cd=0  blocked_cd=0  pool=70  ub=392.3400  t=18.0s
+    [CG iter 0] Added column 547 drone=1  RC=-771.7000  time=201.20  route=[0, 8, 10, 7, 14, 1008, 15, 4, 1005, 0]
+    [CG iter 1] Added column 548 drone=1  RC=-233.1400  time=98.13  route=[0, 9, 10, 8, 4, 1005, 0]
+    [CG iter 2] Added column 549 drone=1  RC=-126.6229  time=116.24  route=[0, 15, 10, 3, 8, 0]
+    [CG iter 3] Added column 550 drone=1  RC=-41.0333  time=156.44  route=[0, 8, 10, 1007, 15, 7, 14, 0]
+    [CG iter 4] Added column 551 drone=1  RC=-29.2167  time=86.97  route=[0, 8, 9, 10, 15, 0]
+    [CG iter 5] Added column 552 drone=1  RC=-44.8650  time=201.49  route=[0, 3, 9, 10, 1007, 7, 14, 0]
+    [CG iter 6] Added column 553 drone=1  RC=-45.9150  time=156.75  route=[0, 14, 7, 1002, 9, 10, 8, 0]
+    [CG iter 7] Added column 554 drone=1  RC=-3.8175  time=97.59  route=[0, 7, 14, 11, 0]
+    [CG iter 8] Added column 555 drone=1  RC=-39.1100  time=115.37  route=[0, 3, 9, 10, 8, 0]
+    [CG iter 9] Added column 556 drone=1  RC=-12.0475  time=72.19  route=[0, 9, 10, 8, 0]
+    [CG iter 10] Added column 557 drone=1  RC=-12.9800  time=102.39  route=[0, 8, 9, 10, 3, 0]
+    [CG iter 11] Added column 558 drone=1  RC=-5.4600  time=90.61  route=[0, 7, 14, 1, 0]
+    [CG iter 12] Added column 559 drone=1  RC=-7.2683  time=148.63  route=[0, 8, 9, 10, 3, 1003, 6, 0]
+    [CG iter 13] Added column 560 drone=1  RC=-5.3300  time=102.80  route=[0, 8, 9, 10, 13, 3, 0]
+    [CG iter 14] Added column 561 drone=1  RC=-10.6900  time=158.99  route=[0, 14, 7, 15, 9, 1007, 10, 8, 0]
+    [CG iter 15] Added column 562 drone=1  RC=-0.7733  time=104.08  route=[0, 8, 9, 10, 3, 12, 0]
+  LP obj: 389.1250  |  pool: 86
+  Branching on transition (13, 8)  phi=0.5000
+
+[Node 122] depth=12  forbidden=8  required=4  forced_cd=0  blocked_cd=0  pool=81  ub=392.3400  t=18.6s
+  Node 122: INFEASIBLE
+
+[Node 123] depth=12  forbidden=7  required=5  forced_cd=0  blocked_cd=0  pool=100  ub=392.3400  t=18.6s
+    [CG iter 0] Added column 563 drone=1  RC=-216.5083  time=111.55  route=[0, 5, 12, 3, 9, 8, 0]
+    [CG iter 1] Added column 564 drone=1  RC=-34.6000  time=110.13  route=[0, 5, 9, 10, 3, 0]
+    [CG iter 2] Added column 565 drone=1  RC=-31.0950  time=105.28  route=[0, 5, 9, 10, 12, 0]
+    [CG iter 3] Added column 566 drone=1  RC=-51.2675  time=119.89  route=[0, 5, 3, 9, 1007, 0]
+    [CG iter 4] Added column 567 drone=1  RC=-65.3300  time=19.62  route=[0, 5, 0]
+    [CG iter 5] Added column 568 drone=1  RC=-12.1000  time=89.96  route=[0, 12, 3, 8, 5, 0]
+    [CG iter 6] Added column 569 drone=1  RC=-15.8200  time=94.45  route=[0, 5, 14, 7, 1, 0]
+    [CG iter 7] Added column 570 drone=1  RC=-0.2900  time=91.97  route=[0, 5, 14, 1, 0]
+  LP obj: 389.0300  |  pool: 108
+  Branching on transition (9, 13)  phi=0.5000
+
+[Node 78] depth=4  forbidden=3  required=1  forced_cd=0  blocked_cd=0  pool=66  ub=392.3400  t=18.9s
+    [CG iter 0] Added column 571 drone=1  RC=-26.1310  time=143.50  route=[0, 12, 6, 1006, 4, 5, 15, 0]
+    [CG iter 1] Added column 572 drone=1  RC=-11.4600  time=117.25  route=[0, 12, 3, 6, 4, 0]
+    [CG iter 2] Added column 573 drone=1  RC=-7.8250  time=106.35  route=[0, 12, 3, 13, 8, 15, 0]
+    [CG iter 3] Added column 574 drone=1  RC=-10.7000  time=112.27  route=[0, 12, 8, 15, 1, 5, 0]
+    [CG iter 4] Added column 575 drone=1  RC=-6.8000  time=135.73  route=[0, 12, 13, 15, 1002, 1, 5, 0]
+    [CG iter 5] Added column 576 drone=1  RC=-6.4900  time=142.13  route=[0, 12, 6, 4, 1005, 1, 5, 0]
+    [CG iter 6] Added column 577 drone=1  RC=-6.3700  time=104.48  route=[0, 12, 3, 13, 15, 0]
+    [CG iter 7] Added column 578 drone=1  RC=-14.3750  time=111.68  route=[0, 12, 15, 1, 5, 0]
+    [CG iter 8] Added column 579 drone=1  RC=-5.9160  time=63.85  route=[0, 15, 1, 5, 0]
+    [CG iter 9] Added column 580 drone=1  RC=-3.0800  time=158.28  route=[0, 12, 6, 4, 1005, 1, 15, 0]
+    [CG iter 10] Added column 581 drone=1  RC=-11.3067  time=140.09  route=[0, 5, 15, 8, 12, 6, 1006, 4, 0]
+    [CG iter 11] Added column 582 drone=1  RC=-1.8100  time=200.97  route=[0, 12, 6, 1006, 2, 14, 1008, 1, 0]
+    [CG iter 12] Added column 583 drone=1  RC=-20.0933  time=164.15  route=[0, 15, 9, 10, 13, 12, 1003, 6, 0]
+    [CG iter 13] Added column 584 drone=1  RC=-3.3533  time=83.53  route=[0, 5, 15, 1, 11, 0]
+    [CG iter 14] Added column 585 drone=1  RC=-4.0000  time=139.50  route=[0, 5, 15, 12, 6, 1006, 4, 0]
+    [CG iter 15] Added column 586 drone=1  RC=-0.8500  time=63.00  route=[0, 5, 15, 1, 0]
+    [CG iter 16] Added column 587 drone=1  RC=-0.4500  time=145.45  route=[0, 12, 13, 3, 1003, 6, 4, 0]
+    [CG iter 17] Added column 588 drone=1  RC=-0.2367  time=104.40  route=[0, 12, 6, 4, 0]
+  LP obj: 385.6000  |  pool: 84
+  Node 78: INTEGER  obj=385.6000
+  *** New incumbent: 385.6000 ***
+
+[Node 79] depth=4  forbidden=2  required=2  forced_cd=0  blocked_cd=0  pool=77  ub=385.6000  t=19.5s
+    [CG iter 0] Added column 589 drone=1  RC=-38.2780  time=148.63  route=[0, 6, 1003, 3, 10, 9, 8, 0]
+    [CG iter 1] Added column 590 drone=1  RC=-58.4350  time=129.19  route=[0, 2, 7, 1, 4, 1005, 0]
+    [CG iter 2] Added column 591 drone=1  RC=-16.1400  time=126.87  route=[0, 4, 2, 14, 1008, 1, 0]
+    [CG iter 3] Added column 592 drone=1  RC=-10.4047  time=160.42  route=[0, 4, 6, 12, 3, 1003, 10, 8, 0]
+    [CG iter 4] Added column 593 drone=1  RC=-4.6797  time=117.25  route=[0, 4, 6, 3, 12, 0]
+    [CG iter 5] Added column 594 drone=1  RC=-5.0500  time=128.07  route=[0, 1005, 1, 2, 14, 7, 0]
+    [CG iter 6] Added column 595 drone=1  RC=-13.0027  time=95.58  route=[0, 6, 4, 0]
+    [CG iter 7] Added column 596 drone=1  RC=-1.1850  time=172.50  route=[0, 4, 6, 1006, 2, 1, 0]
+    [CG iter 8] Added column 597 drone=1  RC=-0.8100  time=133.31  route=[0, 6, 4, 1005, 1, 5, 0]
+  LP obj: 381.0917  |  pool: 86
+  Branching on transition (0, 3)  phi=0.5000
+
+[Node 138] depth=5  forbidden=3  required=2  forced_cd=0  blocked_cd=0  pool=84  ub=385.6000  t=19.8s
+    [CG iter 0] Added column 598 drone=1  RC=-207.3767  time=100.14  route=[0, 9, 13, 8, 4, 0]
+    [CG iter 1] Added column 599 drone=1  RC=-62.3273  time=96.68  route=[0, 8, 13, 3, 4, 0]
+    [CG iter 2] Added column 600 drone=1  RC=-7.2930  time=129.91  route=[0, 4, 6, 3, 1003, 12, 8, 0]
+    [CG iter 3] Added column 601 drone=1  RC=-12.4260  time=151.69  route=[0, 4, 6, 13, 1007, 9, 8, 0]
+    [CG iter 4] Added column 602 drone=1  RC=-6.0490  time=110.02  route=[0, 4, 1, 7, 15, 8, 0]
+    [CG iter 5] Added column 603 drone=1  RC=-6.2395  time=140.63  route=[0, 4, 6, 3, 1003, 13, 0]
+    [CG iter 6] Added column 604 drone=1  RC=-2.5153  time=92.22  route=[0, 4, 1, 5, 15, 8, 0]
+    [CG iter 7] Added column 605 drone=1  RC=-0.0406  time=111.21  route=[0, 4, 6, 8, 0]
+  LP obj: 385.0068  |  pool: 92
+  Branching on transition (3, 1003)  phi=0.5000
+
+[Node 139] depth=5  forbidden=2  required=3  forced_cd=0  blocked_cd=0  pool=86  ub=385.6000  t=20.1s
+    [CG iter 0] Added column 606 drone=1  RC=-39.8488  time=175.28  route=[0, 6, 1006, 11, 14, 1, 0]
+    [CG iter 1] Added column 607 drone=1  RC=-26.1033  time=182.24  route=[0, 6, 12, 10, 1007, 9, 5, 1, 0]
+    [CG iter 2] Added column 608 drone=1  RC=-50.6617  time=159.24  route=[0, 6, 1006, 11, 7, 1, 0]
+    [CG iter 3] Added column 609 drone=1  RC=-28.0483  time=227.06  route=[0, 6, 12, 10, 1007, 15, 14, 1, 0]
+    [CG iter 4] Added column 610 drone=1  RC=-11.6750  time=150.32  route=[0, 6, 12, 1003, 10, 8, 0]
+    [CG iter 5] Added column 611 drone=1  RC=-8.1567  time=184.14  route=[0, 6, 12, 10, 1007, 9, 15, 1, 0]
+  LP obj: 390.5550  |  pool: 92
+  Node 139: pruned after CG
+
+[Node 74] depth=11  forbidden=10  required=1  forced_cd=0  blocked_cd=0  pool=69  ub=385.6000  t=20.3s
+    [CG iter 0] Added column 612 drone=1  RC=-113.0233  time=147.04  route=[0, 11, 14, 7, 15, 9, 1007, 0]
+    [CG iter 1] Added column 613 drone=1  RC=-43.3600  time=116.76  route=[0, 11, 2, 14, 5, 0]
+    [CG iter 2] Added column 614 drone=1  RC=-28.0144  time=141.10  route=[0, 9, 15, 11, 2, 1004, 0]
+    [CG iter 3] Added column 615 drone=1  RC=-19.1267  time=151.71  route=[0, 9, 10, 13, 12, 6, 1006, 4, 0]
+    [CG iter 4] Added column 616 drone=1  RC=-9.7700  time=105.20  route=[0, 9, 15, 7, 1, 5, 0]
+    [CG iter 5] Added column 617 drone=1  RC=-16.3000  time=146.67  route=[0, 9, 10, 13, 3, 1003, 6, 0]
+    [CG iter 6] Added column 618 drone=1  RC=-15.6464  time=124.58  route=[0, 11, 2, 14, 7, 1005, 0]
+    [CG iter 7] Added column 619 drone=1  RC=-11.4800  time=155.39  route=[0, 15, 9, 13, 12, 6, 1006, 4, 0]
+    [CG iter 8] Added column 620 drone=1  RC=-7.6100  time=153.46  route=[0, 15, 9, 13, 12, 6, 1006, 0]
+    [CG iter 9] Added column 621 drone=1  RC=-7.3400  time=96.61  route=[0, 15, 9, 10, 13, 8, 0]
+    [CG iter 10] Added column 622 drone=1  RC=-5.5900  time=95.57  route=[0, 15, 9, 10, 13, 0]
+    [CG iter 11] Added column 623 drone=1  RC=-20.3533  time=99.58  route=[0, 5, 7, 14, 11, 0]
+  LP obj: 387.5767  |  pool: 81
+  Node 74: pruned after CG
+
+[Node 75] depth=11  forbidden=9  required=2  forced_cd=0  blocked_cd=0  pool=78  ub=385.6000  t=20.7s
+    [CG iter 0] Added column 624 drone=1  RC=-31.2300  time=100.03  route=[0, 2, 1, 5, 0]
+    [CG iter 1] Added column 625 drone=1  RC=-32.0583  time=132.96  route=[0, 12, 13, 9, 15, 1002, 1, 0]
+    [CG iter 2] Added column 626 drone=1  RC=-12.2967  time=112.07  route=[0, 13, 9, 5, 1, 0]
+    [CG iter 3] Added column 627 drone=1  RC=-17.5583  time=98.03  route=[0, 2, 11, 1, 0]
+    [CG iter 4] Added column 628 drone=1  RC=-4.2133  time=43.61  route=[0, 5, 1, 0]
+    [CG iter 5] Added column 629 drone=1  RC=-10.6633  time=63.85  route=[0, 15, 1, 5, 0]
+    [CG iter 6] Added column 630 drone=1  RC=-3.4600  time=102.64  route=[0, 13, 9, 15, 1002, 5, 0]
+    [CG iter 7] Added column 631 drone=1  RC=-4.4000  time=113.97  route=[0, 13, 9, 15, 1, 0]
+    [CG iter 8] Added column 632 drone=1  RC=-1.4700  time=117.26  route=[0, 5, 9, 13, 12, 3, 0]
+  LP obj: 385.1700  |  pool: 87
+  Branching on transition (13, 8)  phi=0.5000
+
+[Node 124] depth=7  forbidden=5  required=2  forced_cd=0  blocked_cd=0  pool=64  ub=385.6000  t=21.0s
+    [CG iter 0] Added column 633 drone=1  RC=-18.0075  time=150.09  route=[0, 4, 6, 1006, 3, 8, 5, 0]
+    [CG iter 1] Added column 634 drone=1  RC=-5.7334  time=115.56  route=[0, 4, 6, 3, 0]
+    [CG iter 2] Added column 635 drone=1  RC=-6.0550  time=146.38  route=[0, 4, 6, 1003, 3, 12, 13, 0]
+    [CG iter 3] Added column 636 drone=1  RC=-5.1459  time=128.33  route=[0, 4, 6, 1003, 3, 12, 8, 0]
+    [CG iter 4] Added column 637 drone=1  RC=-0.8441  time=147.60  route=[0, 4, 6, 1003, 3, 12, 8, 9, 0]
+  LP obj: 385.6933  |  pool: 69
+  Node 124: pruned after CG
+
+[Node 125] depth=7  forbidden=4  required=3  forced_cd=0  blocked_cd=0  pool=69  ub=385.6000  t=21.2s
+  Node 125: INFEASIBLE
+
+[Node 132] depth=7  forbidden=6  required=1  forced_cd=0  blocked_cd=0  pool=65  ub=385.6000  t=21.2s
+    [CG iter 0] Added column 638 drone=1  RC=-358.4983  time=182.28  route=[0, 10, 1, 7, 1008, 2, 0]
+    [CG iter 1] Added column 639 drone=1  RC=-54.0231  time=162.49  route=[0, 10, 1007, 9, 1, 14, 7, 0]
+    [CG iter 2] Added column 640 drone=1  RC=-33.5164  time=100.07  route=[0, 10, 13, 3, 12, 0]
+    [CG iter 3] Added column 641 drone=1  RC=-47.5545  time=144.62  route=[0, 10, 13, 3, 1003, 6, 0]
+    [CG iter 4] Added column 642 drone=1  RC=-32.8364  time=83.92  route=[0, 10, 13, 8, 0]
+    [CG iter 5] Added column 643 drone=1  RC=-24.7436  time=162.86  route=[0, 10, 8, 1, 7, 1008, 14, 0]
+    [CG iter 6] Added column 644 drone=1  RC=-21.0082  time=92.60  route=[0, 5, 7, 14, 1, 0]
+    [CG iter 7] Added column 645 drone=1  RC=-10.9237  time=117.97  route=[0, 9, 10, 8, 15, 1, 0]
+    [CG iter 8] Added column 646 drone=1  RC=-14.2850  time=116.17  route=[0, 2, 14, 7, 1, 0]
+    [CG iter 9] Added column 647 drone=1  RC=-38.0233  time=131.34  route=[0, 10, 1007, 15, 1, 11, 0]
+    [CG iter 10] Added column 648 drone=1  RC=-10.6000  time=133.75  route=[0, 11, 1, 10, 1007, 9, 0]
+    [CG iter 11] Added column 649 drone=1  RC=-8.2871  time=60.05  route=[0, 11, 1, 0]
+    [CG iter 12] Added column 650 drone=1  RC=-14.8500  time=116.14  route=[0, 15, 1, 14, 11, 0]
+    [CG iter 13] Added column 651 drone=1  RC=-6.3700  time=95.90  route=[0, 11, 14, 1, 0]
+    [CG iter 14] Added column 652 drone=1  RC=-2.0700  time=95.96  route=[0, 11, 2, 1, 0]
+    [CG iter 15] Added column 653 drone=1  RC=-2.2900  time=99.96  route=[0, 11, 1, 7, 15, 0]
+    [CG iter 16] Added column 654 drone=1  RC=-6.8600  time=107.03  route=[0, 10, 13, 9, 15, 5, 0]
+  LP obj: 377.7800  |  pool: 82
+  Branching on transition (7, 0)  phi=0.5000
+
+[Node 144] depth=8  forbidden=7  required=1  forced_cd=0  blocked_cd=0  pool=73  ub=385.6000  t=21.7s
+    [CG iter 0] Added column 655 drone=1  RC=-32.7171  time=147.05  route=[0, 10, 1007, 9, 7, 11, 0]
+    [CG iter 1] Added column 656 drone=1  RC=-34.1256  time=124.58  route=[0, 11, 2, 14, 7, 1005, 0]
+    [CG iter 2] Added column 657 drone=1  RC=-6.8133  time=83.53  route=[0, 11, 1, 15, 5, 0]
+  LP obj: 382.3700  |  pool: 76
+  Branching on transition (7, 1)  phi=0.5000
+
+[Node 145] depth=8  forbidden=6  required=2  forced_cd=0  blocked_cd=0  pool=82  ub=385.6000  t=21.8s
+    [CG iter 0] Added column 658 drone=1  RC=-33.0278  time=117.71  route=[0, 5, 10, 1, 0]
+    [CG iter 1] Added column 659 drone=1  RC=-33.1667  time=190.04  route=[0, 5, 9, 10, 6, 1006, 1, 0]
+    [CG iter 2] Added column 660 drone=1  RC=-30.2133  time=68.32  route=[0, 5, 11, 1, 0]
+    [CG iter 3] Added column 661 drone=1  RC=-9.8509  time=178.74  route=[0, 10, 3, 1003, 6, 1, 0]
+    [CG iter 4] Added column 662 drone=1  RC=-9.2691  time=103.67  route=[0, 5, 2, 1, 0]
+    [CG iter 5] Added column 663 drone=1  RC=-5.8369  time=119.78  route=[0, 5, 10, 15, 1, 0]
+    [CG iter 6] Added column 664 drone=1  RC=-6.6123  time=159.52  route=[0, 6, 3, 10, 1007, 9, 5, 0]
+    [CG iter 7] Added column 665 drone=1  RC=-3.7977  time=63.00  route=[0, 5, 15, 1, 0]
+    [CG iter 8] Added column 666 drone=1  RC=-1.7140  time=110.25  route=[0, 5, 10, 13, 3, 0]
+  LP obj: 388.3620  |  pool: 91
+  Node 145: pruned after CG
+
+[Node 146] depth=9  forbidden=8  required=1  forced_cd=0  blocked_cd=0  pool=74  ub=385.6000  t=22.2s
+    [CG iter 0] Added column 667 drone=1  RC=-29.2833  time=181.36  route=[0, 2, 14, 7, 1002, 9, 10, 0]
+    [CG iter 1] Added column 668 drone=1  RC=-19.0200  time=130.90  route=[0, 2, 14, 7, 1008, 1, 0]
+    [CG iter 2] Added column 669 drone=1  RC=-10.8800  time=109.96  route=[0, 9, 10, 15, 1, 0]
+    [CG iter 3] Added column 670 drone=1  RC=-2.3100  time=106.13  route=[0, 9, 10, 13, 3, 8, 0]
+    [CG iter 4] Added column 671 drone=1  RC=-2.2000  time=105.72  route=[0, 9, 10, 3, 8, 0]
+    [CG iter 5] Added column 672 drone=1  RC=-11.9700  time=72.19  route=[0, 9, 10, 8, 0]
+    [CG iter 6] Added column 673 drone=1  RC=-0.5200  time=154.33  route=[0, 9, 10, 3, 1003, 6, 4, 1005, 0]
+  LP obj: 388.5100  |  pool: 81
+  Node 146: pruned after CG
+
+[Node 147] depth=9  forbidden=7  required=2  forced_cd=0  blocked_cd=0  pool=76  ub=385.6000  t=22.4s
+  Node 147: INFEASIBLE
+
+[Node 133] depth=7  forbidden=5  required=2  forced_cd=0  blocked_cd=0  pool=72  ub=385.6000  t=22.4s
+  Node 133: INFEASIBLE
+
+[Node 130] depth=9  forbidden=7  required=2  forced_cd=0  blocked_cd=0  pool=56  ub=385.6000  t=22.4s
+    [CG iter 0] Added column 674 drone=1  RC=-97.8200  time=192.94  route=[0, 3, 6, 1006, 2, 4, 0]
+    [CG iter 1] Added column 675 drone=1  RC=-57.2100  time=144.36  route=[0, 1006, 6, 3, 13, 9, 8, 0]
+    [CG iter 2] Added column 676 drone=1  RC=-23.3500  time=156.18  route=[0, 8, 9, 10, 3, 12, 6, 1006, 0]
+    [CG iter 3] Added column 677 drone=1  RC=-26.4573  time=155.45  route=[0, 4, 6, 1006, 12, 13, 9, 8, 0]
+    [CG iter 4] Added column 678 drone=1  RC=-13.0562  time=138.03  route=[0, 8, 13, 3, 12, 6, 1006, 0]
+    [CG iter 5] Added column 679 drone=1  RC=-13.1975  time=175.61  route=[0, 9, 13, 12, 6, 1006, 1, 0]
+    [CG iter 6] Added column 680 drone=1  RC=-4.8550  time=147.26  route=[0, 9, 13, 3, 12, 6, 1006, 0]
+    [CG iter 7] Added column 681 drone=1  RC=-6.0700  time=95.94  route=[0, 2, 1, 0]
+  LP obj: 379.1500  |  pool: 64
+  Branching on transition (9, 10)  phi=0.4444
+
+[Node 148] depth=10  forbidden=8  required=2  forced_cd=0  blocked_cd=0  pool=61  ub=385.6000  t=22.7s
+    [CG iter 0] Added column 682 drone=1  RC=-59.5800  time=178.41  route=[0, 10, 6, 1006, 4, 1, 0]
+    [CG iter 1] Added column 683 drone=1  RC=-23.6100  time=184.91  route=[0, 9, 1007, 10, 6, 4, 1005, 1, 0]
+    [CG iter 2] Added column 684 drone=1  RC=-21.6800  time=119.09  route=[0, 12, 3, 10, 8, 9, 0]
+    [CG iter 3] Added column 685 drone=1  RC=-11.2200  time=174.92  route=[0, 9, 8, 10, 3, 12, 1003, 6, 0]
+    [CG iter 4] Added column 686 drone=1  RC=-13.4100  time=161.51  route=[0, 8, 9, 1007, 10, 3, 12, 6, 1006, 0]
+    [CG iter 5] Added column 687 drone=1  RC=-11.8400  time=126.87  route=[0, 4, 2, 14, 1008, 1, 0]
+    [CG iter 6] Added column 688 drone=1  RC=-0.4825  time=149.18  route=[0, 4, 6, 3, 1003, 12, 8, 9, 0]
+  LP obj: 381.8450  |  pool: 68
+  Branching on transition (0, 12)  phi=0.5000
+
+[Node 149] depth=10  forbidden=7  required=3  forced_cd=0  blocked_cd=0  pool=64  ub=385.6000  t=22.9s
+  Node 149: INFEASIBLE
+
+[Node 150] depth=11  forbidden=9  required=2  forced_cd=0  blocked_cd=0  pool=61  ub=385.6000  t=22.9s
+    [CG iter 0] Added column 689 drone=1  RC=-18.3650  time=178.54  route=[0, 10, 12, 6, 1006, 4, 1, 0]
+    [CG iter 1] Added column 690 drone=1  RC=-20.0350  time=148.42  route=[0, 10, 3, 6, 1006, 4, 0]
+    [CG iter 2] Added column 691 drone=1  RC=-1.1409  time=178.84  route=[0, 4, 6, 3, 12, 1003, 10, 15, 0]
+  LP obj: 387.0955  |  pool: 64
+  Node 150: pruned after CG
+
+[Node 151] depth=11  forbidden=8  required=3  forced_cd=0  blocked_cd=0  pool=68  ub=385.6000  t=23.0s
+  Node 151: INFEASIBLE
+
+[Node 131] depth=9  forbidden=6  required=3  forced_cd=0  blocked_cd=0  pool=64  ub=385.6000  t=23.1s
+    [CG iter 0] Added column 692 drone=1  RC=-231.5400  time=112.93  route=[0, 10, 3, 13, 0]
+    [CG iter 1] Added column 693 drone=1  RC=-294.7100  time=110.93  route=[0, 9, 12, 3, 13, 0]
+    [CG iter 2] Added column 694 drone=1  RC=-57.6500  time=142.17  route=[0, 11, 13, 3, 1003, 12, 0]
+    [CG iter 3] Added column 695 drone=1  RC=-128.8375  time=194.66  route=[0, 2, 7, 1002, 9, 13, 10, 0]
+    [CG iter 4] Added column 696 drone=1  RC=-64.9912  time=216.38  route=[0, 14, 1008, 10, 3, 1003, 12, 13, 0]
+    [CG iter 5] Added column 697 drone=1  RC=-63.0094  time=116.76  route=[0, 11, 2, 14, 5, 0]
+    [CG iter 6] Added column 698 drone=1  RC=-18.2037  time=112.56  route=[0, 13, 10, 3, 12, 0]
+    [CG iter 7] Added column 699 drone=1  RC=-44.2733  time=107.95  route=[0, 4, 2, 11, 5, 0]
+    [CG iter 8] Added column 700 drone=1  RC=-79.1900  time=164.14  route=[0, 11, 2, 1004, 9, 10, 0]
+    [CG iter 9] Added column 701 drone=1  RC=-114.0600  time=163.00  route=[0, 11, 14, 1008, 9, 10, 0]
+    [CG iter 10] Added column 702 drone=1  RC=-44.6367  time=114.98  route=[0, 9, 10, 3, 13, 0]
+    [CG iter 11] Added column 703 drone=1  RC=-34.4100  time=107.58  route=[0, 11, 2, 7, 0]
+    [CG iter 12] Added column 704 drone=1  RC=-54.4550  time=113.71  route=[0, 11, 2, 14, 0]
+    [CG iter 13] Added column 705 drone=1  RC=-39.4850  time=113.69  route=[0, 2, 14, 0]
+    [CG iter 14] Added column 706 drone=1  RC=-79.6950  time=97.59  route=[0, 7, 14, 11, 0]
+    [CG iter 15] Added column 707 drone=1  RC=-7.1650  time=63.11  route=[0, 11, 4, 0]
+    [CG iter 16] Added column 708 drone=1  RC=-9.9300  time=99.66  route=[0, 2, 4, 0]
+    [CG iter 17] Added column 709 drone=1  RC=-5.0150  time=91.66  route=[0, 11, 2, 0]
+    [CG iter 18] Added column 710 drone=1  RC=-5.6950  time=53.68  route=[0, 11, 0]
+    [CG iter 19] Added column 711 drone=1  RC=-1.0600  time=117.37  route=[0, 2, 14, 7, 5, 0]
+  LP obj: 394.6300  |  pool: 84
+  Node 131: pruned after CG
+
+[Node 140] depth=6  forbidden=4  required=2  forced_cd=0  blocked_cd=0  pool=77  ub=385.6000  t=23.7s
+    [CG iter 0] Added column 712 drone=1  RC=-4.7055  time=150.98  route=[0, 4, 6, 3, 13, 1003, 12, 0]
+    [CG iter 1] Added column 713 drone=1  RC=-0.0600  time=108.05  route=[0, 4, 2, 1, 5, 0]
+    [CG iter 2] Added column 714 drone=1  RC=-0.0140  time=24.16  route=[0, 4, 0]
+    [CG iter 3] Added column 715 drone=1  RC=-9.4800  time=116.37  route=[0, 4, 2, 7, 1, 0]
+    [CG iter 4] Added column 716 drone=1  RC=-3.5155  time=126.07  route=[0, 1005, 4, 6, 3, 8, 0]
+    [CG iter 5] Added column 717 drone=1  RC=-8.1500  time=132.76  route=[0, 8, 13, 3, 6, 1006, 0]
+    [CG iter 6] Added column 718 drone=1  RC=-15.6200  time=96.89  route=[0, 8, 13, 3, 12, 4, 0]
+  LP obj: 383.4589  |  pool: 84
+  Branching on transition (0, 15)  phi=0.4286
+
+[Node 152] depth=7  forbidden=5  required=2  forced_cd=0  blocked_cd=0  pool=79  ub=385.6000  t=23.9s
+    [CG iter 0] Added column 719 drone=1  RC=-34.7100  time=106.65  route=[0, 8, 1, 7, 11, 0]
+    [CG iter 1] Added column 720 drone=1  RC=-11.5600  time=117.40  route=[0, 8, 1, 14, 7, 0]
+    [CG iter 2] Added column 721 drone=1  RC=-14.3300  time=128.48  route=[0, 8, 15, 1, 14, 1008, 7, 0]
+    [CG iter 3] Added column 722 drone=1  RC=-8.8350  time=137.33  route=[0, 6, 12, 1003, 3, 13, 8, 0]
+    [CG iter 4] Added column 723 drone=1  RC=-1.6800  time=124.39  route=[0, 8, 3, 6, 1006, 4, 0]
+    [CG iter 5] Added column 724 drone=1  RC=-0.9350  time=126.74  route=[0, 8, 1, 14, 11, 1005, 0]
+    [CG iter 6] Added column 725 drone=1  RC=-0.8450  time=94.85  route=[0, 8, 15, 1, 11, 0]
+  LP obj: 387.2900  |  pool: 86
+  Node 152: pruned after CG
+
+[Node 153] depth=7  forbidden=4  required=3  forced_cd=0  blocked_cd=0  pool=84  ub=385.6000  t=24.2s
+  Node 153: INFEASIBLE
+
+[Node 141] depth=6  forbidden=3  required=3  forced_cd=0  blocked_cd=0  pool=92  ub=385.6000  t=24.2s
+  Node 141: INFEASIBLE
+
+[Node 82] depth=7  forbidden=6  required=1  forced_cd=0  blocked_cd=0  pool=62  ub=385.6000  t=24.2s
+  Node 82: INFEASIBLE
+
+[Node 83] depth=7  forbidden=5  required=2  forced_cd=0  blocked_cd=0  pool=70  ub=385.6000  t=24.2s
+    [CG iter 0] Added column 726 drone=1  RC=-18.1600  time=144.08  route=[0, 6, 12, 1003, 3, 9, 8, 0]
+  LP obj: 386.0600  |  pool: 71
+  Node 83: pruned after CG
+
+[Node 142] depth=12  forbidden=10  required=2  forced_cd=0  blocked_cd=0  pool=85  ub=385.6000  t=24.2s
+    [CG iter 0] Added column 727 drone=1  RC=-14.6400  time=119.28  route=[0, 15, 9, 10, 13, 12, 4, 0]
+    [CG iter 1] Added column 728 drone=1  RC=-14.6400  time=164.15  route=[0, 15, 9, 10, 13, 12, 1003, 6, 0]
+    [CG iter 2] Added column 729 drone=1  RC=-19.2800  time=123.71  route=[0, 13, 10, 1007, 15, 1, 0]
+    [CG iter 3] Added column 730 drone=1  RC=-13.5833  time=95.57  route=[0, 15, 9, 10, 13, 0]
+  LP obj: 384.4900  |  pool: 89
+  Node 142: INTEGER  obj=384.4900
+  *** New incumbent: 384.4900 ***
+  Node 143: pruned by bound (lb=385.1700 >= ub=384.4900)
+  Node 114: pruned by bound (lb=386.5400 >= ub=384.4900)
+  Node 115: pruned by bound (lb=386.5400 >= ub=384.4900)
+  Node 118: pruned by bound (lb=386.9650 >= ub=384.4900)
+  Node 119: pruned by bound (lb=386.9650 >= ub=384.4900)
+  Node 100: pruned by bound (lb=386.9950 >= ub=384.4900)
+  Node 101: pruned by bound (lb=386.9950 >= ub=384.4900)
+  Node 36: pruned by bound (lb=387.0750 >= ub=384.4900)
+  Node 37: pruned by bound (lb=387.0750 >= ub=384.4900)
+  Node 110: pruned by bound (lb=387.2900 >= ub=384.4900)
+  Node 111: pruned by bound (lb=387.2900 >= ub=384.4900)
+  Node 70: pruned by bound (lb=388.4467 >= ub=384.4900)
+  Node 71: pruned by bound (lb=388.4467 >= ub=384.4900)
+  Node 98: pruned by bound (lb=388.6250 >= ub=384.4900)
+  Node 99: pruned by bound (lb=388.6250 >= ub=384.4900)
+  Node 116: pruned by bound (lb=388.6300 >= ub=384.4900)
+  Node 117: pruned by bound (lb=388.6300 >= ub=384.4900)
+  Node 106: pruned by bound (lb=388.8095 >= ub=384.4900)
+  Node 107: pruned by bound (lb=388.8095 >= ub=384.4900)
+  Node 136: pruned by bound (lb=389.0300 >= ub=384.4900)
+  Node 137: pruned by bound (lb=389.0300 >= ub=384.4900)
+  Node 88: pruned by bound (lb=389.0900 >= ub=384.4900)
+  Node 89: pruned by bound (lb=389.0900 >= ub=384.4900)
+  Node 134: pruned by bound (lb=389.1250 >= ub=384.4900)
+  Node 135: pruned by bound (lb=389.1250 >= ub=384.4900)
+  Node 18: pruned by bound (lb=390.9425 >= ub=384.4900)
+  Node 19: pruned by bound (lb=390.9425 >= ub=384.4900)
+  Node 120: pruned by bound (lb=392.7317 >= ub=384.4900)
+  Node 121: pruned by bound (lb=392.7317 >= ub=384.4900)
+  Node 34: pruned by bound (lb=396.6530 >= ub=384.4900)
+  Node 35: pruned by bound (lb=396.6530 >= ub=384.4900)
+  Node 72: pruned by bound (lb=402.5800 >= ub=384.4900)
+  Node 73: pruned by bound (lb=402.5800 >= ub=384.4900)
+
+=================================================================
+  B&P (LABELING) COMPLETE  |  status: optimal
+  Nodes explored : 153
+  Wall time      : 24.38s
+  Best UB (obj)  : 384.4900
+  Best LB        : 384.4900
+  Optimality gap : 0.0000 (0.00%)
+=================================================================
+
+  Drone 2: Route 36 -> [0, 11, 2, 14, 7, 0]  time=115.40
+  Drone 2: Route 188 -> [0, 4, 6, 3, 1003, 12, 8, 0]  time=129.91
+  Drone 1: Route 628 -> [0, 5, 1, 0]  time=43.61
+  Drone 7: Route 730 -> [0, 15, 9, 10, 13, 0]  time=95.57
+[REPORT][BP_Labeling] columns=730 | nodes=153 | UB=384.49 | LB=384.49 | gap=0.0
+BP_Labeling runtime: 24.88s, objective: 384.49, LB: 384.49, gap: 0.0, status: optimal, nodes: 153, depot_revisit_time: 44.09, absm_visit_time: 10.82

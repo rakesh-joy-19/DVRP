@@ -1,0 +1,140 @@
+CASE CONFIGURATION: Customers = 9, ABSMs = 10, Drones = 8, Capacity = 15 pounds, Flight time with full energy = 120 minutes, Planning Horizon = 300
+Greedy route 1: [0, 9, 1, 3, 8, 2, 7, 4, 5, 6, 0]
+Total time: 36.86
+Total greedy solution time: 36.86
+
+====================================================================================================
+Solution Method: MILP
+====================================================================================================
+Set parameter TimeLimit to value 600
+Set parameter MIPFocus to value 3
+DC: {0}
+Customers: {1, 2, 3, 4, 5, 6, 7, 8, 9}
+ABSM: {1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010}
+Drones: {1, 2, 3, 4, 5, 6, 7, 8}
+Gurobi Optimizer version 12.0.1 build v12.0.1rc0 (mac64[arm] - Darwin 24.6.0 24G419)
+
+CPU model: Apple M3
+Thread count: 8 physical cores, 8 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  600
+MIPFocus  3
+
+Optimize a model with 651895 rows, 9920 columns and 398472360 nonzeros
+Model fingerprint: 0x9dc77efe
+Variable types: 6560 continuous, 3360 integer (3360 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+02]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [5e-01, 4e+02]
+Presolve removed 0 rows and 0 columns (presolve time = 304s)...
+Presolve removed 0 rows and 0 columns (presolve time = 323s)...
+Presolve removed 0 rows and 0 columns (presolve time = 327s)...
+Presolve removed 0 rows and 480 columns (presolve time = 331s)...
+Presolve removed 0 rows and 480 columns (presolve time = 335s)...
+Presolve removed 160 rows and 640 columns (presolve time = 533s)...
+Presolve removed 920 rows and 640 columns (presolve time = 536s)...
+Presolve removed 920 rows and 640 columns (presolve time = 540s)...
+Presolve removed 920 rows and 640 columns (presolve time = 964s)...
+Presolve removed 920 rows and 640 columns
+Presolve time: 963.86s
+
+Explored 0 nodes (0 simplex iterations) in 982.98 seconds (110.26 work units)
+Thread count was 1 (of 8 available processors)
+
+Solution count 0
+
+Time limit reached
+Best objective -, best bound -, gap -
+Time limit reached, best solution found so far.
+Total time: inf
+MIP Gap: inf (inf%)
+Solution may be suboptimal due to time limit.
+
+====================================================================================================
+Solution Method: Branch and Price (Labeling)
+====================================================================================================
+
+=================================================================
+  BRANCH AND PRICE (LABELING)  |  DRONEVRP_F4_100_9_ABSM_10_Drones_8_Cap_15_T_full_120
+  time_limit: 600s
+=================================================================
+
+[Node 1] depth=0  forbidden=0  required=0  forced_cd=0  blocked_cd=0  pool=1  ub=inf  t=0.0s
+    [CG iter 0] Added column 2 drone=1  RC=-35.2400  time=1.62  route=[0, 9, 0]
+    [CG iter 1] Added column 3 drone=1  RC=-28.5100  time=8.35  route=[0, 8, 9, 0]
+    [CG iter 2] Added column 4 drone=1  RC=-22.9300  time=7.20  route=[0, 7, 9, 0]
+    [CG iter 3] Added column 5 drone=1  RC=-44.3000  time=13.87  route=[0, 8, 7, 0]
+    [CG iter 4] Added column 6 drone=1  RC=-26.7600  time=10.10  route=[0, 6, 0]
+    [CG iter 5] Added column 7 drone=1  RC=-16.8400  time=20.02  route=[0, 5, 6, 0]
+    [CG iter 6] Added column 8 drone=1  RC=-14.1700  time=22.69  route=[0, 4, 5, 6, 0]
+    [CG iter 7] Added column 9 drone=1  RC=-18.7200  time=18.14  route=[0, 3, 4, 6, 0]
+    [CG iter 8] Added column 10 drone=1  RC=-20.6100  time=16.25  route=[0, 2, 6, 3, 0]
+    [CG iter 9] Added column 11 drone=1  RC=-22.5200  time=14.34  route=[0, 1, 6, 2, 0]
+    [CG iter 10] Added column 12 drone=1  RC=-37.5500  time=5.58  route=[0, 3, 1, 0]
+    [CG iter 11] Added column 13 drone=1  RC=-11.9600  time=27.57  route=[0, 6, 7, 5, 3, 1, 8, 9, 0]
+    [CG iter 12] Added column 14 drone=1  RC=-12.7050  time=24.90  route=[0, 6, 7, 2, 4, 8, 3, 1, 9, 0]
+    [CG iter 13] Added column 15 drone=1  RC=-26.9700  time=17.93  route=[0, 3, 5, 4, 7, 2, 9, 0]
+    [CG iter 14] Added column 16 drone=1  RC=-41.3800  time=25.84  route=[0, 4, 1, 5, 8, 9, 7, 0]
+    [CG iter 15] Added column 17 drone=1  RC=-28.3400  time=22.40  route=[0, 8, 5, 1, 2, 4, 0]
+    [CG iter 16] Added column 18 drone=1  RC=-13.8900  time=27.05  route=[0, 6, 7, 2, 4, 5, 8, 9, 0]
+    [CG iter 17] Added column 19 drone=1  RC=-9.0800  time=26.13  route=[0, 2, 6, 8, 5, 3, 1, 9, 0]
+    [CG iter 18] Added column 20 drone=1  RC=-11.1117  time=21.77  route=[0, 1, 5, 4, 7, 6, 9, 0]
+    [CG iter 19] Added column 21 drone=1  RC=-13.8067  time=21.78  route=[0, 6, 7, 5, 3, 1, 0]
+    [CG iter 20] Added column 22 drone=1  RC=-8.3400  time=26.50  route=[0, 5, 3, 8, 6, 4, 0]
+    [CG iter 21] Added column 23 drone=1  RC=-4.2483  time=23.84  route=[0, 8, 5, 3, 1, 4, 7, 2, 0]
+    [CG iter 22] Added column 24 drone=1  RC=-3.1272  time=27.07  route=[0, 5, 3, 8, 6, 7, 2, 4, 0]
+    [CG iter 23] Added column 25 drone=1  RC=-2.7725  time=28.76  route=[0, 4, 2, 6, 9, 8, 1, 3, 5, 0]
+    [CG iter 24] Added column 26 drone=1  RC=-2.4650  time=28.14  route=[0, 7, 6, 2, 9, 8, 1, 3, 5, 0]
+    [CG iter 25] Added column 27 drone=1  RC=-3.3300  time=27.89  route=[0, 1, 8, 3, 5, 4, 2, 7, 6, 9, 0]
+    [CG iter 26] Added column 28 drone=1  RC=-6.1033  time=9.37  route=[0, 1, 8, 9, 0]
+    [CG iter 27] Added column 29 drone=1  RC=-7.6800  time=21.99  route=[0, 8, 3, 5, 4, 7, 9, 0]
+    [CG iter 28] Added column 30 drone=1  RC=-3.5900  time=15.48  route=[0, 6, 7, 2, 9, 1, 0]
+    [CG iter 29] Added column 31 drone=1  RC=-4.3200  time=20.26  route=[0, 7, 6, 9, 8, 3, 1, 0]
+    [CG iter 30] Added column 32 drone=1  RC=-2.4700  time=18.09  route=[0, 7, 4, 1, 3, 8, 9, 0]
+    [CG iter 31] Added column 33 drone=1  RC=-2.1100  time=16.67  route=[0, 1, 4, 7, 6, 9, 0]
+    [CG iter 32] Added column 34 drone=1  RC=-3.3350  time=17.81  route=[0, 2, 7, 6, 8, 9, 0]
+    [CG iter 33] Added column 35 drone=1  RC=-2.4500  time=22.93  route=[0, 6, 2, 4, 1, 3, 8, 9, 0]
+    [CG iter 34] Added column 36 drone=1  RC=-2.0900  time=22.81  route=[0, 1, 3, 8, 9, 6, 7, 2, 4, 0]
+    [CG iter 35] Added column 37 drone=1  RC=-0.6000  time=15.03  route=[0, 7, 2, 9, 8, 1, 0]
+    [CG iter 36] Added column 38 drone=1  RC=-2.2400  time=17.23  route=[0, 9, 6, 8, 1, 0]
+    [CG iter 37] Added column 39 drone=1  RC=-0.7600  time=19.08  route=[0, 9, 7, 6, 8, 1, 0]
+    [CG iter 38] Added column 40 drone=1  RC=-0.1600  time=17.50  route=[0, 1, 8, 9, 7, 2, 4, 0]
+    [CG iter 39] Added column 41 drone=1  RC=-0.8850  time=15.79  route=[0, 1, 3, 8, 9, 7, 2, 0]
+    [CG iter 40] Added column 42 drone=1  RC=-0.5100  time=27.74  route=[0, 6, 7, 2, 4, 5, 1, 8, 9, 0]
+    [CG iter 41] Added column 43 drone=1  RC=-1.9900  time=10.44  route=[0, 7, 2, 4, 9, 0]
+    [CG iter 42] Added column 44 drone=1  RC=-2.4300  time=15.01  route=[0, 6, 7, 4, 9, 0]
+    [CG iter 43] Added column 45 drone=1  RC=-2.3400  time=23.35  route=[0, 6, 7, 4, 5, 3, 1, 9, 0]
+    [CG iter 44] Added column 46 drone=1  RC=-4.3400  time=11.12  route=[0, 2, 6, 9, 0]
+    [CG iter 45] Added column 47 drone=1  RC=-2.2800  time=15.98  route=[0, 1, 5, 3, 8, 9, 0]
+    [CG iter 46] Added column 48 drone=1  RC=-6.1300  time=22.88  route=[0, 2, 6, 7, 4, 5, 3, 1, 0]
+    [CG iter 47] Added column 49 drone=1  RC=-2.0550  time=15.42  route=[0, 6, 7, 2, 4, 9, 0]
+    [CG iter 48] Added column 50 drone=1  RC=-1.1000  time=19.42  route=[0, 2, 7, 6, 9, 8, 1, 0]
+    [CG iter 49] Added column 51 drone=1  RC=-1.2700  time=8.50  route=[0, 2, 9, 1, 0]
+    [CG iter 50] Added column 52 drone=1  RC=-3.6100  time=18.22  route=[0, 4, 5, 3, 8, 9, 0]
+    [CG iter 51] Added column 53 drone=1  RC=-1.2000  time=13.81  route=[0, 4, 7, 6, 9, 0]
+    [CG iter 52] Added column 54 drone=1  RC=-1.0300  time=23.41  route=[0, 9, 6, 8, 3, 5, 0]
+    [CG iter 53] Added column 55 drone=1  RC=-3.7400  time=20.07  route=[0, 2, 4, 5, 8, 9, 0]
+    [CG iter 54] Added column 56 drone=1  RC=-1.4100  time=19.67  route=[0, 4, 5, 1, 3, 8, 9, 0]
+    [CG iter 55] Added column 57 drone=1  RC=-0.9500  time=19.45  route=[0, 1, 3, 8, 6, 2, 9, 0]
+    [CG iter 56] Added column 58 drone=1  RC=-0.5900  time=19.95  route=[0, 9, 8, 6, 7, 4, 0]
+    [CG iter 57] Added column 59 drone=1  RC=-1.1850  time=13.03  route=[0, 2, 9, 8, 1, 0]
+    [CG iter 58] Added column 60 drone=1  RC=-0.5900  time=14.34  route=[0, 1, 9, 6, 2, 0]
+  LP obj: 27.8900  |  pool: 60
+  Node 1: INTEGER  obj=27.8900
+  *** New incumbent: 27.8900 ***
+
+=================================================================
+  B&P (LABELING) COMPLETE  |  status: optimal
+  Nodes explored : 1
+  Wall time      : 1.40s
+  Best UB (obj)  : 27.8900
+  Best LB        : 27.8900
+  Optimality gap : 0.0000 (0.00%)
+=================================================================
+
+  Drone 1: Route 27 -> [0, 1, 8, 3, 5, 4, 2, 7, 6, 9, 0]  time=27.89
+[REPORT][BP_Labeling] columns=60 | nodes=1 | UB=27.89 | LB=27.89 | gap=0.0
+BP_Labeling runtime: 1.92s, objective: 27.89, LB: 27.89, gap: 0.0, status: optimal, nodes: 1, depot_revisit_time: 0.00, absm_visit_time: 0.00
